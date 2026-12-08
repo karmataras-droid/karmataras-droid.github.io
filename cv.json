@@ -9,18 +9,18 @@
     "favicon": "/favicon.svg",
     "appleTouchIcon": "/apple-touch-icon.png",
     "seo": {
-      "title": "Constructa | A Constructivist Astro Portfolio Theme",
-      "description": "An expressive, agent-friendly Astro portfolio theme. Configure content, navigation, typography, motion, palettes and SEO in one cv.json. Explore the live demo.",
+      "title": "Taras, B2B Marketing Manager, Leeds",
+      "description": "B2B marketer with eight years in marketing and communications. Specialise in demand generation, content and events. Based in Leeds, UK. Open to hybrid or remote roles.",
       "keywords": [
-        "Astro theme",
-        "constructivist design",
-        "portfolio template",
-        "agent-friendly",
-        "single-file configuration",
-        "scroll-driven animation"
+        "B2B marketing",
+        "demand generation",
+        "content marketing",
+        "events",
+        "Leeds",
+        "marketing manager"
       ],
       "image": "/og.png",
-      "imageAlt": "Constructa: a bold constructivist Astro theme with interleaved typography and a pixel globe.",
+      "imageAlt": "Taras Semeniuk, B2B Marketing Manager in Leeds.",
       "twitterHandle": "",
       "noIndex": false
     },
@@ -56,84 +56,72 @@
     }
   },
   "basics": {
-    "name": "Alex Morgan",
-    "label": "Designer & Developer",
+    "name": "Taras Semeniuk",
+    "label": "B2B Marketing Manager",
     "image": "/demo/avatar.svg",
-    "email": "hello@example.com",
-    "url": "https://mirahikari.github.io/astro-constructivist/",
-    "summary": "An independent designer and developer exploring the space between clear systems and expressive interfaces. This fictional profile demonstrates the Constructa theme; every word, image, link and section is configurable in one JSON file.",
+    "email": "taras@semeniuk.co.uk",
+    "url": "https://karmataras-droid.github.io",
+    "summary": "In my recent role, I ran demand generation across webinars, newsletters, events, video and LinkedIn, plus the go-to-market work behind it. I built automations to keep campaigns running. Previously, I worked in the central Communications and Engagement department at the University of Leeds.",
     "theme": "red",
     "location": {
-      "address": "London",
-      "city": "London",
+      "address": "Leeds, United Kingdom",
+      "city": "Leeds",
       "countryCode": "GB",
       "region": "United Kingdom"
     },
     "profiles": [
       {
-        "network": "GitHub",
-        "icon": "mdi:github",
-        "username": "MiraHikari",
-        "url": "https://github.com/MiraHikari/astro-constructivist"
-      },
-      {
-        "network": "Astro",
-        "icon": "simple-icons:astro",
-        "username": "Astro",
-        "url": "https://astro.build"
-      },
-      {
-        "network": "Source",
-        "icon": "mdi:code-tags",
-        "username": "Constructa",
-        "url": "https://github.com/MiraHikari/astro-constructivist#readme"
+        "network": "LinkedIn",
+        "icon": "mdi:linkedin",
+        "username": "tarassemeniuk",
+        "url": "https://www.linkedin.com/in/tarassemeniuk"
       }
     ],
     "about": {
       "personalInfo": [
         {
           "label": "Focus",
-          "value": "Design & development"
+          "value": "B2B Marketing and Demand Generation"
         },
         {
           "label": "Location",
-          "value": "London, UK"
+          "value": "Leeds, UK"
         },
         {
-          "label": "Practice",
-          "value": "Independent"
+          "label": "Availability",
+          "value": "Open to Marketing Manager and Lead roles in Leeds, UK, or remote UK and global"
         },
         {
-          "label": "Approach",
-          "value": "Clarity with character"
+          "label": "Experience",
+          "value": "Eight years in marketing and communications"
         }
       ],
       "traits": [
         {
-          "text": "Turn complex ideas into clear interfaces"
+          "text": "Turn expertise into content people read and act on"
         },
         {
-          "text": "Treat typography as part of the system"
+          "text": "Run demand generation end-to-end, from campaign to sales handoff"
         },
         {
-          "text": "Prototype early and iterate thoughtfully"
+          "text": "Test, measure and repeat what works"
         },
         {
-          "text": "Build for keyboard, touch and motion preferences"
+          "text": "Use AI tools to cut manual work without replacing judgement"
         }
       ],
       "highlights": [
         {
-          "text": "Four fictional case studies to demonstrate the layout"
+          "text": "Led marketing at VUX World (VUX AI) from April 2023 to November 2026"
         },
         {
-          "text": "One JSON file controls this entire portfolio"
+          "text": "Grew a B2B newsletter from 500 to over 5,000 subscribers"
         },
         {
-          "text": "Open-source theme, ready to make your own"
+          "text": "Grew the University of Leeds Instagram from 35,000 to over 100,000 followers"
         },
         {
-          "text": "Original vector demo artwork included"
+          "text": "Completed AI Fluency and Google Analytics training in October 2026"
         }
       ],
       "quote": {
@@ -157,33 +145,33 @@
   },
   "hero": {
     "nameLines": [
-      "Alex",
-      "Morgan"
+      "Taras",
+      "Semeniuk"
     ],
-    "role": "Independent designer & developer",
-    "description": "Thoughtful interfaces. Useful systems. A little unexpected.",
-    "location": "London, United Kingdom",
-    "availability": "Available for select collaborations",
+    "role": "B2B Marketing and Demand Generation",
+    "description": "B2B marketer with eight years in marketing and communications, including public sector work at the University of Leeds.",
+    "location": "Leeds, United Kingdom",
+    "availability": "Open to Marketing Manager and Lead roles in Leeds, UK, or remote UK and global.",
     "cta": {
       "label": "Explore the work",
       "href": "#projects"
     },
     "metrics": [
       {
-        "value": "04",
-        "label": "Selected projects"
+        "value": "8",
+        "label": "Years in marketing and communications"
       },
       {
-        "value": "03",
-        "label": "Disciplines"
+        "value": "500 to 5,000+",
+        "label": "Newsletter subscribers"
       },
       {
-        "value": "01",
-        "label": "Independent practice"
+        "value": "35,000 to 100,000+",
+        "label": "Instagram followers"
       },
       {
-        "value": "∞",
-        "label": "Ideas to explore"
+        "value": "20+",
+        "label": "Webinars"
       }
     ],
     "note": "Design with intent. Build for people.",
@@ -198,16 +186,16 @@
       "autoRotate": true,
       "speed": 0.12,
       "dotSize": 2.2,
-      "latitude": 51.5,
-      "longitude": -0.12,
-      "label": "Based in London. Building everywhere."
+      "latitude": 53.8,
+      "longitude": -1.55,
+      "label": "Based in Leeds. Building everywhere."
     },
     "marquee": [
-      "Design & development",
-      "Open source",
-      "Thoughtful systems",
-      "Type & motion",
-      "Independent practice"
+      "Demand generation",
+      "B2B campaigns",
+      "Webinars",
+      "Events",
+      "Content & communications"
     ]
   },
   "sections": [
@@ -294,112 +282,111 @@
   ],
   "work": [
     {
-      "name": "Independent Practice",
-      "position": "Designer & Developer",
-      "location": "London",
-      "location_type": "Remote",
-      "url": "https://example.com",
-      "startDate": "2023-01",
-      "summary": "Example role: bring visual identity, interaction and implementation together. Replace this entry with your own work history.",
+      "name": "VUX AI",
+      "position": "Marketing Manager",
+      "location": "Leeds, United Kingdom",
+      "startDate": "2023-04",
+      "endDate": "2026-11",
+      "summary": "Led marketing.",
       "responsibilities": [
-        "Translate briefs into accessible design systems",
-        "Build and maintain fast static experiences",
-        "Document design decisions for future collaborators"
+        "Ran demand generation: webinars, newsletter, events, video and LinkedIn thought leadership",
+        "Led go-to-market work connecting campaigns to sales, with a focus on target accounts and qualified opportunities",
+        "Launched new website in 2026"
       ],
       "achievements": [
-        "A coherent handoff from exploration to production",
-        "Reduced visual complexity without losing character"
-      ],
-      "skills": {
-        "TypeScript": "simple-icons:typescript",
-        "Astro": "simple-icons:astro",
-        "CSS": "simple-icons:css",
-        "Figma": "simple-icons:figma"
-      }
+        "Consistent webinar series that achieved targets",
+        "Newsletter growth from 500 to over 5,000 subscribers",
+        "Grew the founder's LinkedIn audience to over 35,000 followers"
+      ]
     },
     {
-      "name": "Form & Function Studio",
-      "position": "Creative Developer",
-      "location": "London",
-      "location_type": "Hybrid",
-      "startDate": "2021-06",
-      "endDate": "2022-12",
-      "summary": "Example role: prototype expressive digital experiences with a multidisciplinary team. This is fictional demo content, not a real employment claim.",
+      "name": "University of Leeds",
+      "position": "Content Producer",
+      "location": "Leeds, United Kingdom",
+      "startDate": "2022-10",
+      "endDate": "2023-03",
+      "summary": "Planned and delivered strategic internal campaigns in the central Communications and Engagement department.",
       "responsibilities": [
-        "Prototype scroll-driven interactions",
-        "Connect reusable components to structured content"
+        "Planned internal campaigns from objectives to evaluation, using audience insight to define segments and choose channels and formats that would reach them",
+        "Advised senior stakeholders across faculties and central services on messaging, including communications supporting institutional goals and change initiatives",
+        "Produced long-form editorial, explainer videos and interactive digital content for different audiences, adapting tone and format to each"
       ],
       "achievements": [
-        "Delivered documented and reusable interface patterns"
+        "Led LGBT+ History Month content in different formats",
+        "Worked with senior stakeholders in the Vice-Chancellor's office to coordinate production and release of the Vice-Chancellor's annual festive message"
+      ]
+    },
+    {
+      "name": "University of Leeds",
+      "position": "Digital Communications Assistant",
+      "location": "Leeds, United Kingdom",
+      "startDate": "2018-08",
+      "endDate": "2022-10",
+      "summary": "Led digital communications and marketing campaigns across the University's central social channels.",
+      "responsibilities": [
+        "Coordinated the strategy of the University's key social media channels and the editorial calendar of content aligned with communications and marketing priorities",
+        "Developed social media channels, including strategies for TikTok and Twitter accounts",
+        "Led the social media campaign for the opening of the Sir William Henry Bragg Building"
       ],
-      "skills": {
-        "JavaScript": "simple-icons:javascript",
-        "Vue": "simple-icons:vuedotjs",
-        "Git": "simple-icons:git"
-      }
+      "achievements": [
+        "Grew the University's Instagram audience from 35,000 to over 100,000 followers"
+      ]
     }
   ],
   "volunteer": [],
   "projects": [
     {
-      "name": "Forma Studio",
-      "description": "A fictional architecture journal exploring how space, type and structure can work together.",
+      "name": "Marketing request triage system",
+      "description": "In a small marketing team, requests arrive from chat and email, and it is not always clear which ones matter most first. A system to take those unstructured requests, classify them with AI, and rank them by a fixed priority score, so a small team can see what matters first. I am building it from my time working alone in marketing at VUX, for other people and teams in a similar position.",
       "isActive": true,
       "highlights": [
-        "Editorial grids that adapt to every viewport",
-        "A restrained palette with architectural rhythm",
-        "Keyboard-friendly navigation throughout",
-        "Original vector mockup included with the theme"
+        "Unstructured requests from chat and email, classified with AI",
+        "Fixed priority score to rank what matters first",
+        "Built for small marketing teams in a similar position",
+        "Building now"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
       "image": {
         "url": "/demo/project-forma.svg",
         "position": "container"
       }
     },
     {
-      "name": "Common Ground",
-      "description": "A concept platform for people who make useful things together. Less interface, more intention.",
+      "name": "Ongoing webinar series",
+      "description": "Demand generation and audience growth in a crowded market. I crafted compelling narratives for over 20 lead generation webinars, running each from setup to content repurposing. Achieved registration targets across the series.",
       "isActive": true,
       "highlights": [
-        "A clear, flexible identity system",
-        "Human-readable content and open layouts",
-        "Progressive enhancement over client-side complexity"
+        "Over 20 lead generation webinars",
+        "Run from setup to content repurposing",
+        "Achieved registration targets across the series"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
       "image": {
         "url": "/demo/project-common.svg",
         "position": "container"
       }
     },
     {
-      "name": "Open Index",
-      "description": "An imagined research library. A place for references, connections and ideas worth keeping.",
-      "isActive": true,
+      "name": "Newsletter growth, VUX AI",
+      "description": "A small list of 500 subscribers, with no regular channel to reach them. A regular weekly newsletter with a roundup of recent content published by the company, including the latest industry news and highlights. Grew subscribers from 500 to over 5,000.",
+      "isActive": false,
       "highlights": [
-        "Structured information with room to breathe",
-        "Fast search and carefully considered hierarchy",
-        "A complete example case, not a claimed client project"
+        "Weekly newsletter with a roundup of recent content",
+        "Latest industry news and highlights",
+        "Grew subscribers from 500 to over 5,000"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
       "image": {
         "url": "/demo/project-index.svg",
         "position": "container"
       }
     },
     {
-      "name": "Fieldwork",
-      "description": "A self-initiated concept archive of color, shape and quiet observations.",
+      "name": "New website launch for VUX AI",
+      "description": "Old website did not represent the positioning and direction of the company. I led the research, briefing and launch of the new VUX AI website working with a designer and developer. As a result, we delivered a website that organises and displays the content much better than the old one and communicates the company's ambition.",
       "isActive": false,
       "highlights": [
-        "Art direction without decorative noise",
-        "Responsive image and type compositions",
-        "Original SVG artwork with no remote image dependency"
+        "Led research, briefing and launch",
+        "Worked with a designer and developer",
+        "Content organised and displayed better than the old site"
       ],
-      "url": "https://example.com",
       "image": {
         "url": "/demo/project-fieldwork.svg",
         "position": "container"
@@ -408,398 +395,142 @@
   ],
   "education": [
     {
-      "institution": "Independent Learning",
-      "area": "Design systems & creative development",
-      "studyType": "Ongoing practice",
-      "startDate": "2023-01"
-    },
-    {
-      "institution": "Example School of Design",
-      "area": "Communication & digital design",
-      "studyType": "Fictional demo qualification",
-      "startDate": "2018-09",
-      "endDate": "2021-06"
+      "institution": "University of Huddersfield",
+      "area": "Marketing",
+      "studyType": "BA (Hons), First-class Honours",
+      "startDate": "2014-09",
+      "endDate": "2018-06"
     }
   ],
   "certificates": [
     {
-      "name": "Accessible Interface Design",
-      "date": "2025-06",
-      "issuer": "Example learning record"
+      "name": "AI Fluency",
+      "date": "2026-10",
+      "issuer": "Claude Academy by Anthropic"
+    },
+    {
+      "name": "Google Analytics",
+      "date": "2026-10",
+      "issuer": "Google Skillshop"
     }
   ],
   "awards": [],
   "publications": [],
   "skills": [
     {
-      "name": "HTML",
-      "icon": "simple-icons:html5",
-      "level": "Intermediate",
-      "category": "Frontend",
+      "name": "Go-to-market",
+      "icon": "mdi:target",
+      "category": "Demand generation",
       "keywords": [
-        "Web Development",
-        "Frontend"
+        "Go-to-market",
+        "B2B campaigns"
       ]
     },
     {
-      "name": "CSS",
-      "icon": "ri:css3-fill",
-      "level": "Intermediate",
-      "category": "Frontend",
+      "name": "B2B campaigns",
+      "icon": "mdi:bullhorn",
+      "category": "Demand generation",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
+        "B2B campaigns",
+        "Demand generation"
       ]
     },
     {
-      "name": "JavaScript",
-      "icon": "simple-icons:javascript",
-      "level": "Expert",
-      "category": "Core",
+      "name": "Webinars",
+      "icon": "mdi:video",
+      "category": "Demand generation",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Full-Stack"
+        "Webinars",
+        "Demand generation"
       ]
     },
     {
-      "name": "Tailwind",
-      "icon": "mdi:tailwind",
-      "level": "Intermediate",
-      "category": "Frontend",
+      "name": "Events",
+      "icon": "mdi:calendar-star",
+      "category": "Demand generation",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
+        "Events",
+        "Demand generation"
       ]
     },
     {
-      "name": "TypeScript",
-      "icon": "simple-icons:typescript",
-      "level": "Expert",
-      "category": "Core",
+      "name": "Content strategy",
+      "icon": "mdi:text-box",
+      "category": "Content and communications",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
+        "Content strategy",
+        "Content"
       ]
     },
     {
-      "name": "Node",
-      "icon": "ri:nodejs-line",
-      "level": "Intermediate",
-      "category": "Backend",
+      "name": "LinkedIn",
+      "icon": "mdi:linkedin",
+      "category": "Content and communications",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "JavaScript",
-        "Server"
+        "LinkedIn",
+        "Social media"
       ]
     },
     {
-      "name": "SQL",
-      "icon": "simple-icons:mysql",
-      "level": "Intermediate",
-      "category": "Backend",
+      "name": "Video",
+      "icon": "mdi:play-circle",
+      "category": "Content and communications",
       "keywords": [
-        "Database",
-        "SQL",
-        "Data Storage",
-        "Backend"
+        "Video",
+        "Content"
       ]
     },
     {
-      "name": "MongoDB",
-      "icon": "simple-icons:mongodb",
-      "level": "Intermediate",
-      "category": "Backend",
+      "name": "Internal campaigns",
+      "icon": "mdi:email",
+      "category": "Content and communications",
       "keywords": [
-        "Database",
-        "Files",
-        "Data Storage",
-        "Backend"
+        "Internal campaigns",
+        "Internal communications"
       ]
     },
     {
-      "name": "Git",
-      "icon": "mdi:git",
-      "level": "Intermediate",
-      "category": "Tooling",
+      "name": "n8n",
+      "icon": "simple-icons:n8n",
+      "category": "CRM and automation",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "icon": "mdi:github",
-      "level": "Expert",
-      "category": "Tooling",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "icon": "ri:nextjs-line",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "icon": "mdi:react",
-      "level": "Expert",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Vue",
-      "icon": "mdi:vuejs",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Docker",
-      "icon": "mdi:docker",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Virtual Environments",
-        "Backend"
-      ]
-    },
-    {
-      "name": "NestJS",
-      "icon": "simple-icons:nestjs",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "IOC"
-      ]
-    },
-    {
-      "name": "Vite",
-      "icon": "simple-icons:vite",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Build Tool"
+        "Automation",
+        "n8n"
       ]
     },
     {
       "name": "WordPress",
       "icon": "ri:wordpress-fill",
-      "level": "Intermediate",
-      "category": "Tooling",
+      "category": "CRM and automation",
       "keywords": [
-        "PHP",
-        "Full-Stack",
-        "Frontend"
+        "WordPress",
+        "Publishing"
       ]
     },
     {
-      "name": "Golang",
-      "icon": "simple-icons:go",
-      "level": "Beginner",
-      "category": "Core",
+      "name": "Claude",
+      "icon": "simple-icons:claude",
+      "category": "AI and measurement",
       "keywords": [
-        "Backend",
-        "Cloud Services"
+        "Claude",
+        "AI"
       ]
     },
     {
-      "name": "Astro",
-      "icon": "simple-icons:astro",
-      "level": "Expert",
-      "category": "Frontend",
+      "name": "Google Analytics",
+      "icon": "simple-icons:googleanalytics",
+      "category": "AI and measurement",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "SSR",
-        "Static Generation",
-        "Multiple Themes"
-      ]
-    },
-    {
-      "name": "PHP",
-      "icon": "simple-icons:php",
-      "level": "Intermediate",
-      "category": "Core",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "Full-Stack"
-      ]
-    },
-    {
-      "name": "Nginx",
-      "icon": "simple-icons:nginx",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "Web Server"
-      ]
-    },
-    {
-      "name": "Tauri",
-      "icon": "simple-icons:tauri",
-      "level": "Intermediate",
-      "category": "Other",
-      "keywords": [
-        "Desktop Apps",
-        "Rust",
-        "WebView",
-        "Cross-Platform"
-      ]
-    },
-    {
-      "name": "Rust",
-      "icon": "simple-icons:rust",
-      "level": "Intermediate",
-      "category": "Core",
-      "keywords": [
-        "Desktop Apps",
-        "WebView",
-        "Systems Programming",
-        "High Performance"
-      ]
-    },
-    {
-      "name": "Socket.IO",
-      "icon": "simple-icons:socketdotio",
-      "level": "Beginner",
-      "category": "Backend",
-      "keywords": [
-        "Real-Time Communication",
-        "Websocket"
-      ]
-    },
-    {
-      "name": "Electron",
-      "icon": "simple-icons:electron",
-      "level": "Beginner",
-      "category": "Other",
-      "keywords": [
-        "Desktop Apps",
-        "WebView"
-      ]
-    },
-    {
-      "name": "Shell",
-      "icon": "simple-icons:shell",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Linux",
-      "icon": "simple-icons:linux",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "OS",
-        "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Vercel",
-      "icon": "simple-icons:vercel",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Netlify",
-      "icon": "simple-icons:netlify",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Tencent Cloud",
-      "icon": "mdi:cloud-outline",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Cloud Services"
-      ]
-    },
-    {
-      "name": "Cloudflare Edge Functions",
-      "icon": "simple-icons:cloudflare",
-      "level": "Expert",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Edge Computing"
+        "Google Analytics",
+        "Measurement"
       ]
     }
   ],
-  "languages": [
-    {
-      "language": "English",
-      "fluency": "Native"
-    },
-    {
-      "language": "French",
-      "fluency": "Conversational"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Visual culture",
-      "keywords": [
-        "Typography",
-        "Architecture",
-        "Photography"
-      ]
-    }
-  ],
+  "languages": [],
+  "interests": [],
   "references": [],
   "images": {
-    "intro": "A fictional field notebook of color, geometry and form. Original vector compositions, included with the theme.",
+    "intro": "Field notes: colour, geometry and form.",
     "list": [
       {
         "image": "/demo/study-01.svg",
@@ -835,7 +566,7 @@
     "site.themeCredit": "Built with Constructa",
     "site.themeDescription": "A constructivist Astro theme. One file. Entirely yours.",
     "site.print": "Print / PDF",
-    "site.attribution": "Constructa theme demo. Alex Morgan and the projects shown are fictional.",
+    "site.attribution": "Taras Semeniuk — B2B Marketing Manager, Leeds.",
     "footer.contact": "Contact",
     "footer.elsewhere": "Elsewhere",
     "footer.colophon": "Colophon",
@@ -843,7 +574,7 @@
     "footer.type": "Type: Anton, Space Grotesk, Instrument Serif, JetBrains Mono.",
     "footer.build": "Build: Astro, GSAP, Lenis, TypeScript.",
     "footer.grid": "Grid: twelve columns, considered type, one signal.",
-    "footer.rights": "Demo content for the Constructa theme",
+    "footer.rights": "Taras Semeniuk",
     "hero.reroll": "Remix the type",
     "hero.pause": "Pause globe rotation",
     "hero.play": "Resume globe rotation",
@@ -896,7 +627,7 @@
     "about.manifestoFirst": "Curiosity in.",
     "about.manifestoMiddle": "Useful things",
     "about.manifestoLast": "out.",
-    "about.note": "A fictional profile. A fully working theme.",
+    "about.note": "B2B marketer based in Leeds.",
     "about.principle": "Operating principle",
     "about.values": "Values",
     "about.method": "Working method",
@@ -997,12 +728,12 @@
     "contact.selected": "Selected",
     "contact.copyManually": "Copy manually",
     "contact.copyFailed": "Copy failed",
-    "contact.note": "This is the Constructa theme demo. Replace this address and every line of copy in cv.json.",
+    "contact.note": "Based in Leeds, open to B2B marketing, content and communications roles, hybrid or remote. Message me on LinkedIn or by email.",
     "contact.details": "Contact details",
     "contact.seal": "Open to conversation",
     "contact.statusLabel": "Status",
-    "contact.status": "Open to collaboration",
-    "contact.statusNote": "A fictional designer profile showing what your portfolio can become.",
+    "contact.status": "Open to Marketing Manager and Lead roles",
+    "contact.statusNote": "Based in Leeds, open to B2B marketing, content and communications roles, hybrid or remote.",
     "contact.elsewhere": "Elsewhere / Profiles",
     "contact.channels": "channels",
     "contact.end": "End of dossier",
