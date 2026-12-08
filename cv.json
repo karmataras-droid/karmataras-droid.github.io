@@ -43,9 +43,9 @@
     },
     "loader": {
       "enabled": true,
-      "minimumDuration": 1800,
+      "minimumDuration": 800,
       "maxWait": 6000,
-      "label": "Constructa",
+      "label": "Taras Semeniuk",
       "colors": [
         "#f03a17",
         "#1d4ed8",
