@@ -346,7 +346,7 @@
         "Building now"
       ],
       "image": {
-        "url": "/demo/project-forma.svg",
+        "url": "/marketing-triage-system.png",
         "position": "container"
       }
     },
@@ -360,7 +360,7 @@
         "Achieved registration targets across the series"
       ],
       "image": {
-        "url": "/demo/project-common.svg",
+        "url": "/unparsed-event.png",
         "position": "container"
       }
     },
@@ -374,7 +374,7 @@
         "Grew subscribers from 500 to over 5,000"
       ],
       "image": {
-        "url": "/demo/project-index.svg",
+        "url": "/newsletter-social-growth.png",
         "position": "container"
       }
     },
@@ -388,7 +388,7 @@
         "Content organised and displayed better than the old site"
       ],
       "image": {
-        "url": "/demo/project-fieldwork.svg",
+        "url": "/new-website.png",
         "position": "container"
       }
     }
