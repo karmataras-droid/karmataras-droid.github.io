@@ -1,8 +1,8 @@
 {
   "$schema": "./cv.schema.json",
   "site": {
-    "url": "https://mirahikari.github.io",
-    "base": "/astro-constructivist/",
+    "url": "https://karmataras-droid.github.io",
+    "base": "/",
     "lang": "en",
     "locale": "en_US",
     "timeZone": "Europe/London",
