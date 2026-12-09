@@ -1,7 +1,7 @@
 {
   "$schema": "./cv.schema.json",
   "site": {
-    "url": "https://karmataras-droid.github.io",
+    "url": "https://semeniuk.co.uk",
     "base": "/",
     "lang": "en",
     "locale": "en_US",
