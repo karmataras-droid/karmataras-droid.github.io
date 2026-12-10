@@ -412,16 +412,6 @@
           "tone": "ink"
         },
         {
-          "id": "gallery",
-          "label": "Gallery",
-          "title": "Field notes",
-          "kicker": "Looking outside the screen",
-          "tagline": "Contact sheet",
-          "enabled": true,
-          "nav": false,
-          "tone": "paper"
-        },
-        {
           "id": "contact",
           "label": "Contact",
           "title": "Contact",
@@ -433,7 +423,7 @@
         }
       ],
       "minItems": 1,
-      "maxItems": 8,
+      "maxItems": 7,
       "type": "array",
       "items": {
         "type": "object",
@@ -447,7 +437,6 @@
               "projects",
               "education",
               "skills",
-              "gallery",
               "contact"
             ]
           },

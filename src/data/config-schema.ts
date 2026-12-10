@@ -58,7 +58,6 @@ const sectionIds = [
   'projects',
   'education',
   'skills',
-  'gallery',
   'contact',
 ] as const
 const toneSchema = z.enum(['paper', 'paper-2', 'ink', 'accent'])
@@ -125,16 +124,6 @@ const defaultSections = [
     tone: 'ink',
   },
   {
-    id: 'gallery',
-    label: 'Gallery',
-    title: 'Field notes',
-    kicker: 'Looking outside the screen',
-    tagline: 'Contact sheet',
-    enabled: true,
-    nav: false,
-    tone: 'paper',
-  },
-  {
     id: 'contact',
     label: 'Contact',
     title: 'Contact',
@@ -156,7 +145,7 @@ export const sectionsSchema = z.array(z.object({
   enabled: z.boolean().default(true),
   nav: z.boolean().default(false),
   tone: toneSchema.default('paper'),
-}).strict()).min(1).max(8).refine(items => new Set(items.map(item => item.id)).size === items.length, 'Section IDs must be unique').refine(items => items.some(item => item.enabled), 'At least one section must be enabled').default([...defaultSections])
+}).strict()).min(1).max(7).refine(items => new Set(items.map(item => item.id)).size === items.length, 'Section IDs must be unique').refine(items => items.some(item => item.enabled), 'At least one section must be enabled').default([...defaultSections])
 
 export const siteSchema = z.object({
   url: httpUrlSchema.refine((value) => {

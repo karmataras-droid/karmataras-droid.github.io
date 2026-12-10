@@ -259,16 +259,6 @@
       "enabled": true
     },
     {
-      "id": "gallery",
-      "label": "Gallery",
-      "title": "Field notes",
-      "kicker": "Looking outside the screen",
-      "tagline": "Contact sheet",
-      "tone": "paper",
-      "nav": false,
-      "enabled": false
-    },
-    {
       "id": "contact",
       "label": "Contact",
       "title": "Contact",
