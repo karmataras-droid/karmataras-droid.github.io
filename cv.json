@@ -29,9 +29,9 @@
       "scrollMotion": true,
       "projectExhibition": true,
       "cursor": true,
-      "blueprint": true,
-      "commandPalette": true,
-      "posterStudio": true,
+      "blueprint": false,
+      "commandPalette": false,
+      "posterStudio": false,
       "print": true,
       "themeSwitch": true,
       "marquee": true,
@@ -58,13 +58,12 @@
   "basics": {
     "name": "Taras Semeniuk",
     "label": "B2B Marketing Manager",
-    "image": "/demo/avatar.svg",
     "email": "taras@semeniuk.co.uk",
-    "url": "https://karmataras-droid.github.io",
+    "url": "https://semeniuk.co.uk",
     "summary": "In my recent role, I ran demand generation across webinars, newsletters, events, video and LinkedIn, plus the go-to-market work behind it. I built automations to keep campaigns running. Previously, I worked in the central Communications and Engagement department at the University of Leeds.",
     "theme": "red",
     "location": {
-      "address": "Leeds, United Kingdom",
+      "address": "Leeds",
       "city": "Leeds",
       "countryCode": "GB",
       "region": "United Kingdom"
@@ -101,7 +100,7 @@
           "text": "Turn expertise into content people read and act on"
         },
         {
-          "text": "Run demand generation end-to-end, from campaign to sales handoff"
+          "text": "Run demand generation from campaign to sales handoff"
         },
         {
           "text": "Test, measure and repeat what works"
@@ -149,7 +148,7 @@
       "Semeniuk"
     ],
     "role": "B2B Marketing and Demand Generation",
-    "description": "B2B marketer with eight years in marketing and communications, including public sector work at the University of Leeds.",
+    "description": "B2B marketing and communications that grow audiences and turn them into pipeline.",
     "location": "Leeds, United Kingdom",
     "availability": "Open to Marketing Manager and Lead roles in Leeds, UK, or remote UK and global.",
     "cta": {
@@ -158,20 +157,20 @@
     },
     "metrics": [
       {
-        "value": "8",
-        "label": "Years in marketing and communications"
-      },
-      {
         "value": "500 to 5,000+",
-        "label": "Newsletter subscribers"
+        "label": "Newsletter subscribers · VUX AI"
       },
       {
         "value": "35,000 to 100,000+",
-        "label": "Instagram followers"
+        "label": "Instagram followers · University of Leeds"
       },
       {
         "value": "20+",
-        "label": "Webinars"
+        "label": "Webinars · VUX AI"
+      },
+      {
+        "value": "8",
+        "label": "Years in marketing and communications"
       }
     ],
     "note": "Design with intent. Build for people.",
@@ -267,7 +266,7 @@
       "tagline": "Contact sheet",
       "tone": "paper",
       "nav": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "contact",
@@ -526,33 +525,21 @@
       ]
     }
   ],
-  "languages": [],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Ukrainian",
+      "fluency": "Native"
+    }
+  ],
   "interests": [],
   "references": [],
   "images": {
     "intro": "Field notes: colour, geometry and form.",
-    "list": [
-      {
-        "image": "/demo/study-01.svg",
-        "alt": "Abstract vermilion circle above a dark horizon",
-        "desc": "Study 01 / Horizon"
-      },
-      {
-        "image": "/demo/study-02.svg",
-        "alt": "Overlapping architectural arches in cream and blue",
-        "desc": "Study 02 / Aperture"
-      },
-      {
-        "image": "/demo/study-03.svg",
-        "alt": "A typographic grid in warm gray and acid yellow",
-        "desc": "Study 03 / Rhythm"
-      },
-      {
-        "image": "/demo/study-04.svg",
-        "alt": "Geometric stair forms on terracotta paper",
-        "desc": "Study 04 / Ascent"
-      }
-    ]
+    "list": []
   },
   "ui": {
     "site.tagline": "Considered type. Honest structure. Made for the web.",
@@ -566,7 +553,7 @@
     "site.themeCredit": "Built with Constructa",
     "site.themeDescription": "A constructivist Astro theme. One file. Entirely yours.",
     "site.print": "Print / PDF",
-    "site.attribution": "Taras Semeniuk — B2B Marketing Manager, Leeds.",
+    "site.attribution": "Taras Semeniuk, B2B Marketing Manager, Leeds.",
     "footer.contact": "Contact",
     "footer.elsewhere": "Elsewhere",
     "footer.colophon": "Colophon",
@@ -574,7 +561,7 @@
     "footer.type": "Type: Anton, Space Grotesk, Instrument Serif, JetBrains Mono.",
     "footer.build": "Build: Astro, GSAP, Lenis, TypeScript.",
     "footer.grid": "Grid: twelve columns, considered type, one signal.",
-    "footer.rights": "Taras Semeniuk",
+    "footer.rights": "All rights reserved",
     "hero.reroll": "Remix the type",
     "hero.pause": "Pause globe rotation",
     "hero.play": "Resume globe rotation",

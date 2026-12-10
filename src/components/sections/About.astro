@@ -19,7 +19,6 @@ award.summary,
 ]
 const quote = about?.quote
 const languages = cv.languages ?? []
-const interests = cv.interests ?? []
 const references = cv.references ?? []
 
 const meta = [
@@ -124,18 +123,6 @@ const meta = [
           <li>
             <span class="display about__compact-name">{language.language}</span>
             <span class="mono about__compact-meta">{language.fluency}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
-
-    <div class="about__appendix-block">
-      <h3 class="meta">{text('about.interests')}</h3>
-      <ul class="about__compact-list">
-        {interests.map(interest => (
-          <li>
-            <span class="display about__compact-name">{interest.name}</span>
-            <span class="mono about__compact-meta">{interest.keywords?.join(' / ')}</span>
           </li>
         ))}
       </ul>

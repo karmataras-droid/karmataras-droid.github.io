@@ -3,7 +3,7 @@ import { cv } from '@/data/cv'
 import { asset, section, text } from '@/data/site'
 
 const { name, label, summary, email, phone, url, profiles, location, image } = cv.basics
-const locationText = [location?.address, location?.region, location?.countryCode].filter(Boolean).join(', ')
+const locationText = [location?.address, location?.region].filter(Boolean).join(', ')
 const nameParts = cv.hero.nameLines.length
 ? cv.hero.nameLines
 : name.replace(/([a-z])([A-Z])/g, '$1 $2').split(/\s+/).filter(Boolean)

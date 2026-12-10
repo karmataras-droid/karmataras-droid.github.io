@@ -38,7 +38,7 @@
   position: relative;
   flex: 1;
   display: grid;
-  grid-template-columns: minmax(0,3.4fr) minmax(13rem,1fr);
+  grid-template-columns: minmax(0,2fr) minmax(20rem,1.3fr);
   align-items: center;
   gap: clamp(1.5rem,4vw,4rem);
   min-height: 0;
@@ -80,7 +80,8 @@
   font-family: var(--font-display);
   font-weight: 400;
   text-transform: uppercase;
-  font-size: min(calc(43svh / var(--name-lines)),calc(94cqw / var(--name-units)),19rem);
+  /* Name reduced to roughly half its former size; the animation is untouched. */
+  font-size: min(calc(21.5svh / var(--name-lines)),calc(47cqw / var(--name-units)),9.5rem);
   line-height: 1.04;
   letter-spacing: -.05em;
   pointer-events: none;
@@ -183,10 +184,13 @@
 }
 
 .hero__description {
-  max-width: 30ch;
+  max-width: 26ch;
   margin-top: .8rem;
-  font-size: .82rem;
-  line-height: 1.65;
+  /* Positioning line: the largest copy in the hero, set in Instrument Serif. */
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 3.8vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
 }
 
 .hero__explore {
@@ -200,6 +204,57 @@
   margin-top: 1rem;
   font-size: .8rem;
   font-weight: 500;
+}
+
+/* Hero call to action row: primary email button beside the secondary link. */
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.hero__email,
+.hero__explore--secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.25rem;
+  border: 2px solid var(--fg);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.hero__email {
+  /* Inside the orange annotation, the primary button needs a light background to stand out. */
+  border-color: var(--bg);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.hero__email:hover {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.hero__explore--secondary {
+  margin-top: 0;
+  border-top: 2px solid var(--on-accent);
+  background: transparent;
+  color: var(--on-accent);
+}
+
+.hero__explore--secondary:hover {
+  background: var(--on-accent);
+  color: var(--accent);
 }
 
 .hero__visual {
@@ -257,7 +312,7 @@
   display: inline-flex;
   align-items: center;
   gap: .35rem;
-  min-height: 2rem;
+  min-height: 2.75rem;
   font-size: .68rem;
 }
 
@@ -265,7 +320,7 @@
   display: inline-flex;
   align-items: center;
   gap: .5rem;
-  min-height: 2rem;
+  min-height: 2.75rem;
   padding: 0;
   border: 0;
   background: transparent;
@@ -290,7 +345,7 @@
   display: inline-flex;
   align-items: center;
   gap: .7rem;
-  min-height: 2rem;
+  min-height: 2.75rem;
   font-size: .65rem;
   letter-spacing: .03em;
   text-transform: none;
@@ -330,13 +385,13 @@
 @media (max-width:63.99rem) {
 
   .hero__layout {
-    grid-template-columns: minmax(0,2.8fr) minmax(11rem,1fr);
+    grid-template-columns: minmax(0,1.9fr) minmax(16rem,1.2fr);
     min-height: 31rem;
     gap: 1.4rem;
   }
 
   .hero__name {
-    font-size: min(calc(43svh / var(--name-lines)),calc(93cqw / var(--name-units)));
+    font-size: min(calc(21.5svh / var(--name-lines)),calc(46.5cqw / var(--name-units)));
   }
 
   .hero__construction {
@@ -375,7 +430,7 @@
   }
 
   .hero__name {
-    font-size: min(calc(42svh / var(--name-lines)),calc(95cqw / var(--name-units)));
+    font-size: min(calc(21svh / var(--name-lines)),calc(47.5cqw / var(--name-units)));
     line-height: 1.06;
   }
 
@@ -425,8 +480,8 @@
   }
 
   .hero__description {
-    font-size: .8rem;
-    line-height: 1.55;
+    font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+    line-height: 1.12;
     margin-top: .65rem;
   }
 
@@ -454,7 +509,7 @@
   }
 
   .hero__metric-label {
-    font-size: .58rem;
+    font-size: 0.8125rem;
   }
 
   .hero__utility {
@@ -469,11 +524,11 @@
   }
 
   .hero__profiles a {
-    font-size: .6rem;
+    font-size: 0.8125rem;
   }
 
   .hero__print {
-    font-size: .52rem;
+    font-size: 0.8125rem;
   }
 
   .hero__issue {
@@ -496,7 +551,102 @@
   }
 
   .hero__name {
-    font-size: min(14rem,calc(93cqw / var(--name-units)));
+    font-size: min(7rem,calc(46.5cqw / var(--name-units)));
+  }
+}
+
+/* Small phones (390px wide): name, role and bio, then both buttons, all
+   visible without scrolling. Visual, remix link and metrics are set aside. */
+@media (max-width: 30rem) {
+  .hero__pin {
+    min-height: 0;
+    padding-top: 0.5rem;
+  }
+
+  .hero__coordinates {
+    display: none;
+  }
+
+  .hero__layout {
+    gap: 0.6rem;
+    padding-block: 0.6rem 0.75rem;
+  }
+
+  .hero__type {
+    order: 1;
+  }
+
+  .hero__name {
+    font-size: min(calc(21svh / var(--name-lines)), calc(47.5cqw / var(--name-units)));
+  }
+
+  .hero__construction,
+  .hero__visual,
+  .hero__remix {
+    display: none;
+  }
+
+  .hero__plane {
+    height: 30%;
+    width: 55%;
+  }
+
+  .hero__side {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .hero__annotation {
+    order: 1;
+    padding: 0.6rem 0 0.15rem;
+  }
+
+  .hero__role {
+    font-size: 1rem;
+  }
+
+  .hero__description {
+    margin-top: 0.45rem;
+    font-size: 1.9rem;
+    line-height: 1.1;
+    max-width: 24ch;
+  }
+
+  .hero__actions {
+    order: 2;
+    margin-top: 0.25rem;
+  }
+
+  .hero__email,
+  .hero__explore--secondary {
+    flex: 1 1 auto;
+    min-height: 2.75rem;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.8125rem;
+  }
+
+  .hero__explore {
+    margin-top: 0.25rem;
+    padding-block: 0.5rem;
+  }
+
+  .hero__bottom {
+    /* Keep the stats visible on mobile, below the buttons; hide only the utility links. */
+    padding-block: 0.5rem;
+  }
+
+  .hero__utility {
+    display: none;
+  }
+
+  .hero__foot {
+    padding-block: 0.25rem;
+  }
+
+  .hero__scroll {
+    display: none;
   }
 }
 

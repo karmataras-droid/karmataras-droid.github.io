@@ -2,7 +2,9 @@
   .topbar__nav {
     gap: 1rem;
   }
+}
 
+@media (max-width: 47.99rem) {
   .rail {
     display: none;
   }
@@ -68,8 +70,8 @@
   .plate-head {
     grid-template-columns: 1.8rem minmax(0, 1fr);
     gap: 0.5rem;
-    margin-bottom: 2.5rem;
-    padding-bottom: 1.25rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.65rem;
   }
 
   .plate-head__index {
@@ -93,22 +95,23 @@
     flex-wrap: wrap;
     gap: 0.6rem;
     margin-top: 1rem;
-    font-size: 0.48rem;
+    font-size: 0.8125rem;
   }
 
   .plate-head .kicker {
-    font-size: 0.51rem;
+    font-size: 0.8125rem;
     letter-spacing: 0.07em;
   }
 
   .plate__watermark {
-    font-size: 65vw;
-    opacity: 0.3;
+    font-size: 32vw;
+    opacity: 0.2;
   }
 
   .plate__end {
     gap: 0.6rem;
-    font-size: 0.46rem;
+    margin-top: 1.5rem;
+    font-size: 0.8125rem;
     letter-spacing: 0.04em;
   }
 

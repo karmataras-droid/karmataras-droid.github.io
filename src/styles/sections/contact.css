@@ -38,6 +38,10 @@
       }
 
       .contact__email {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        padding-block: 0.35rem;
         font-size: clamp(1.2rem, 2.4vw, 2rem);
         font-weight: 600;
         line-height: 1.2;
@@ -54,7 +58,7 @@
         display: inline-flex;
         align-items: center;
         gap: 0.4rem;
-        min-height: 2.5rem;
+        min-height: 2.75rem;
         padding: 0.3rem 0.6rem;
         border: 2px solid var(--fg);
         background: transparent;
@@ -184,6 +188,7 @@
         grid-template-columns: 2rem 2rem minmax(8rem, 1fr) minmax(0, 1.5fr) auto;
         align-items: center;
         gap: 0.75rem;
+        min-height: 2.75rem;
         padding-block: 0.65rem;
         transition:
           background-color 0.2s var(--ease-out),

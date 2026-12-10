@@ -40,12 +40,6 @@ const meta = `${String(total).padStart(2, '0')} ${text('skills.skills')} · ${St
     </p>
   </div>
 
-  <div class="skills__legend mono" aria-hidden="true">
-    <span><span class="skills__legend-mark skills__legend-mark--expert"></span> {text('skills.expert')}</span>
-    <span><span class="skills__legend-mark skills__legend-mark--intermediate"></span> {text('skills.intermediate')}</span>
-    <span><span class="skills__legend-mark skills__legend-mark--beginner"></span> {text('skills.beginner')}</span>
-  </div>
-
   <div class="skills__groups">
     {
       groups.map((group, groupIndex) => (
@@ -61,10 +55,7 @@ const meta = `${String(total).padStart(2, '0')} ${text('skills.skills')} · ${St
           <ul class="skills__wall">
             {group.skills.map((skill, index) => (
               <li
-                class:list={[
-                  'skill',
-                  skill.level && `skill--${skill.level.toLowerCase()}`,
-                ]}
+                class="skill"
                 data-skill-item
                 data-category={group.category}
               >
@@ -73,8 +64,6 @@ const meta = `${String(total).padStart(2, '0')} ${text('skills.skills')} · ${St
                   <Icon name={skill.icon} width={16} height={16} />
                 </span>
                 <span class="skill__name display">{skill.name}</span>
-                {skill.level && <span class="skill__level mono">{skill.level}</span>}
-                <span class="skill__notches" aria-hidden="true"><i></i><i></i><i></i></span>
               </li>
             ))}
           </ul>

@@ -7,7 +7,7 @@ import { cv } from '@/data/cv'
 import { allSections, asset, section, site, text } from '@/data/site'
 import { seededRandom } from '@/utils/seed'
 
-const { name, label, profiles } = cv.basics
+const { name, label, email, profiles } = cv.basics
 const hero = cv.hero
 const settings = section('top')
 const lines = hero.nameLines.length
@@ -61,13 +61,15 @@ const canFollow = !hero.cta.href.startsWith('#') || hero.cta.href === '#main'
             </span>
           ))}
         </h1>
-        {hero.typography.mixed && hero.typography.shuffle && <button class="hero__remix" type="button" data-type-remix><span class="hero__remix-mark" aria-hidden="true">↔</span>{text('hero.reroll')}</button>}
       </div>
       <div class="hero__side">
         <div class="hero__annotation" data-hero-note>
           <p class="hero__role">{hero.role || label}</p>
           <p class="hero__description">{hero.description}</p>
-          {canFollow && <a class="hero__explore" href={asset(hero.cta.href)} data-magnetic><span>{hero.cta.label}</span><Arrow size={27} /></a>}
+          <div class="hero__actions">
+            {email && <a class="hero__email" href={`mailto:${email}`} data-magnetic><span>Email me</span><Arrow size={27} /></a>}
+            {canFollow && <a class="hero__explore hero__explore--secondary" href={asset(hero.cta.href)} data-magnetic><span>{hero.cta.label}</span><Arrow size={27} /></a>}
+          </div>
         </div>
         {hero.globe.enabled && <div class="hero__visual" data-hero-visual><PixelGlobe /></div>}
       </div>

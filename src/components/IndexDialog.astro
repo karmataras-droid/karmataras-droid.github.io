@@ -1,13 +1,11 @@
 ---
 import ConstructionMark from '@/components/ConstructionMark.astro'
-import { indexGroups } from '@/components/index/entries'
-import IndexResults from '@/components/index/IndexResults.astro'
 import Icon from '@/components/ui/Icon.astro'
 import { cv } from '@/data/cv'
 import { section, sectionLinks, site, text } from '@/data/site'
 
 const { email, profiles, name, label, location } = cv.basics
-const locationText = [location?.city, location?.region, location?.countryCode].filter(Boolean).join(', ')
+const locationText = [location?.city, location?.region].filter(Boolean).join(', ')
 ---
 <dialog id="indexDialog" class="index-dialog print-hide" aria-labelledby="index-title" data-menu-state="closed">
   <div class="index-dialog__artwork" aria-hidden="true">
@@ -24,25 +22,6 @@ const locationText = [location?.city, location?.region, location?.countryCode].f
       </button>
     </header>
 
-    <div class="index-dialog__find" role="search">
-      <label class="index-dialog__find-label mono" for="indexSearch">{text('index.find')}</label>
-      <input
-        id="indexSearch"
-        class="index-dialog__find-input"
-        type="search"
-        placeholder={text('index.placeholder')}
-        autocomplete="off"
-        spellcheck="false"
-        aria-controls="indexResults"
-        data-command-input
-      />
-      <p class="index-dialog__find-hint mono">
-        <kbd>⌘</kbd><kbd>K</kbd>
-        <span class="index-dialog__find-hint-text">{text('index.shortcutHint')}</span>
-      </p>
-    </div>
-    <p class="mono index-dialog__find-status" data-command-status aria-live="polite"></p>
-
     <div class="index-dialog__body">
       <div class="index-dialog__intro">
         <p class="mono index-dialog__eyebrow">{text('index.navigation')} / {String(sectionLinks.length).padStart(2, '0')}</p>
@@ -57,7 +36,7 @@ const locationText = [location?.city, location?.region, location?.countryCode].f
       </div>
 
       <div class="index-dialog__main">
-        <nav class="index-dialog__nav" aria-label={text('index.sectionsLabel')} data-command-nav>
+        <nav class="index-dialog__nav" aria-label={text('index.sectionsLabel')}>
           <ol class="index-dialog__list">
             {
               sectionLinks.map((link, index) => (
@@ -73,13 +52,6 @@ const locationText = [location?.city, location?.region, location?.countryCode].f
             }
           </ol>
         </nav>
-
-        <div class="index-dialog__results" id="indexResults" data-command-results hidden>
-          <IndexResults groups={indexGroups} />
-          <p class="index-dialog__empty" data-command-empty hidden>
-            {text('index.empty')}
-          </p>
-        </div>
       </div>
 
       <aside class="index-dialog__aside">
@@ -145,11 +117,9 @@ const locationText = [location?.city, location?.region, location?.countryCode].f
 
 <script>
 import { initClocks } from '@/scripts/clock'
-import { initCommandSearch } from '@/scripts/command-search'
 import { initIndexDialog } from '@/scripts/index-dialog'
 
 initIndexDialog()
-initCommandSearch()
 initClocks()
 </script>
 

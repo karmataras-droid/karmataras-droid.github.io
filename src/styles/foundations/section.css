@@ -9,6 +9,11 @@
     position: relative;
     padding-block: var(--section-pad);
     border-top: 2px solid var(--fg);
+    scroll-margin-top: calc(var(--header-height, 4.5rem) + 1rem);
+  }
+
+  section[id] {
+    scroll-margin-top: calc(var(--header-height, 4.5rem) + 1rem);
   }
 
   .plate--flush {
@@ -132,5 +137,17 @@
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--fg-3);
+  }
+
+  /* Mobile: section intro spacing roughly halved, ghost number kept small. */
+  @media (max-width: 47.99rem) {
+    .plate-head {
+      padding-bottom: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .plate-note {
+      margin-bottom: 0.75rem;
+    }
   }
 }

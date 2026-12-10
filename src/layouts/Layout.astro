@@ -1,9 +1,7 @@
 ---
-import BlueprintPanel from '@/components/BlueprintPanel.astro'
 import Cursor from '@/components/Cursor.astro'
 import IndexDialog from '@/components/IndexDialog.astro'
 import Lightbox from '@/components/Lightbox.astro'
-import PosterStudio from '@/components/PosterStudio.astro'
 import PrintPoster from '@/components/PrintPoster.astro'
 import SceneHud from '@/components/SceneHud.astro'
 import SectionRail from '@/components/SectionRail.astro'
@@ -209,9 +207,7 @@ const jsonLd = JSON.stringify({
     </main>
 
     <SceneHud />
-    {site.features.blueprint && <BlueprintPanel />}
-    {site.features.posterStudio && <PosterStudio />}
-    {site.features.commandPalette && <IndexDialog />}
+    <IndexDialog />
     <Lightbox />
     {site.features.cursor && <Cursor />}
 

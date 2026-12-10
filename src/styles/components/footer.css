@@ -31,6 +31,9 @@
       }
 
       .footer__top {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
         color: var(--ink-fg-2);
         border-bottom: 1px solid color-mix(in oklab, var(--ink-fg) 30%, transparent);
         padding-bottom: 0.2rem;
@@ -54,7 +57,9 @@
       }
 
       .footer__email {
-        display: inline-block;
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
         font-size: clamp(1rem, 1.6vw, 1.3rem);
         font-weight: 600;
         border-bottom: 1px solid currentColor;
@@ -88,7 +93,8 @@
 
       .footer__links a {
         display: flex;
-        align-items: baseline;
+        align-items: center;
+        min-height: 2.75rem;
         gap: 0.45rem;
         font-size: var(--fs-small);
         color: var(--ink-fg-2);
@@ -150,6 +156,12 @@
         gap: 0.4rem 1.2rem;
       }
 
+      .footer__legal a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+      }
+
       .footer__legal a:hover {
         color: var(--accent-lit);
       }
@@ -172,6 +184,16 @@
 
         .footer__legal {
           flex-direction: column;
+        }
+
+        /* Informative footer text is at least 13px on mobile. */
+        .footer__theme {
+          font-size: 0.8125rem;
+        }
+
+        .footer__handle,
+        .footer__index {
+          font-size: 0.8125rem;
         }
       }
 

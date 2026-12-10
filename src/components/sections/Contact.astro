@@ -8,11 +8,8 @@ import { section, site, text } from '@/data/site'
 const { email, phone, profiles, location, name } = cv.basics
 const locationText = [
 ...new Set([
-location?.address,
 location?.city,
 location?.region,
-location?.postalCode,
-location?.countryCode,
 ].filter(Boolean)),
 ].join(', ')
 const meta = profiles.length > 0
@@ -126,11 +123,6 @@ const year = new Date().getFullYear()
 
   <footer class="contact__foot">
     <span class="mono">{text('contact.end')} / {name} — {year}</span>
-    {site.features.posterStudio && (
-<button class="contact__poster" type="button" data-poster-open aria-haspopup="dialog" aria-controls="posterStudio">
-      {text('contact.poster')} <Arrow size={18} />
-    </button>
-)}
     <a
       class="arrow-link"
       href={section('top').enabled

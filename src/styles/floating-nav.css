@@ -27,6 +27,8 @@
 .topbar[data-nav-layout="split"] .topbar__inner {
   display: grid;
   grid-template-columns: minmax(9rem, 1fr) auto minmax(7.5rem, 1fr) auto;
+  grid-auto-columns: auto;
+  grid-auto-flow: column;
   align-items: stretch;
   gap: 0.6rem;
   width: 100%;
@@ -49,10 +51,62 @@
   transition: background-color 0.25s, color 0.25s, box-shadow 0.4s var(--ease-expo), translate 0.4s var(--ease-expo);
 }
 
-.topbar[data-nav-layout="split"][data-dock-state="scrolled"] .topbar__brand,
-.topbar[data-nav-layout="split"][data-dock-state="scrolled"] .topbar__appearance,
-.topbar[data-nav-layout="split"][data-dock-state="scrolled"] .topbar__nav a {
-  box-shadow: 3px 4px 0 color-mix(in srgb, var(--fg) 18%, transparent);
+.topbar[data-nav-layout="split"][data-dock-state="scrolled"] {
+  /* Solid paper background once scrolled, so content never shows through. */
+  background: var(--bg);
+  backdrop-filter: none;
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.topbar[data-nav-layout="split"][data-dock-state="top"] {
+  background: var(--bg);
+}
+
+/* Header email button: orange primary, matching the solid button style. */
+.topbar[data-nav-layout="split"] .topbar__email {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 6.8rem;
+  min-height: 2.75rem;
+  height: 100%;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--fg);
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 3px 3px 0 var(--fg);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  pointer-events: auto;
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.4s var(--ease-expo), translate 0.4s var(--ease-expo);
+}
+
+.topbar[data-nav-layout="split"] .topbar__email:hover {
+  background: var(--fg);
+  color: var(--bg);
+  translate: -1px -2px;
+  box-shadow: 4px 5px 0 var(--accent);
+}
+
+/* Index button in its neutral form: plain nav tile, not orange primary. */
+.topbar[data-nav-layout="split"] .topbar__index-tile.topbar__index--neutral {
+  min-width: 6.8rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--line-strong);
+  background: color-mix(in srgb, var(--bg) 96%, transparent);
+  color: var(--fg);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--fg) 12%, transparent);
+}
+
+.topbar[data-nav-layout="split"] .topbar__index-tile.topbar__index--neutral:hover {
+  background: var(--fg);
+  color: var(--bg);
+  box-shadow: 4px 5px 0 var(--accent);
 }
 
 .topbar[data-nav-layout="split"] .topbar__brand {
@@ -373,6 +427,37 @@ html:not(.js) .topbar__nav a:hover {
   }
 
   .topbar[data-nav-layout="split"] .topbar__palette {
+    display: none;
+  }
+}
+
+/* Side index: hidden below 768px, kept on desktop but kept clear of content. */
+@media (max-width: 47.99rem) {
+  .rail {
+    display: none !important;
+  }
+}
+
+@media (min-width: 48rem) {
+  .rail {
+    display: block;
+  }
+}
+
+@media (min-width: 64rem) and (max-width: 90rem) {
+  .rail {
+    right: 0.25rem;
+  }
+
+  .rail__link {
+    font-size: 0.55rem;
+  }
+}
+
+/* Header email button is covered by the hero email button on small phones. */
+@media (max-width: 30rem) {
+  .topbar[data-nav-layout="split"] .topbar__email,
+  .topbar__email {
     display: none;
   }
 }

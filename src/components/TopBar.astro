@@ -4,7 +4,7 @@ import ThemeSwitch from '@/components/ui/ThemeSwitch.astro'
 import { cv } from '@/data/cv'
 import { allSections, sectionLinks, site, text } from '@/data/site'
 
-const { name } = cv.basics
+const { name, email } = cv.basics
 const [firstName, ...rest] = name.trim().split(/\s+|(?<=[a-z])(?=[A-Z])/)
 const lastName = rest.join('')
 const navigation = sectionLinks.filter(link => link.nav)
@@ -32,9 +32,8 @@ const navigation = sectionLinks.filter(link => link.nav)
     </nav>
     {site.features.themeSwitch && <div class="topbar__tools topbar__appearance"><ThemeSwitch /></div>}
 
-      {site.features.commandPalette && (
-<button
-  class="topbar__tool topbar__tool--index topbar__index-tile"
+      <button
+  class="topbar__tool topbar__index-tile topbar__index--neutral"
   type="button"
   aria-haspopup="dialog"
   aria-controls="indexDialog"
@@ -47,7 +46,11 @@ const navigation = sectionLinks.filter(link => link.nav)
         <span class="topbar__tool-label">{text('site.index')}</span>
         <span class="topbar__tool-arrow" aria-hidden="true">↗</span>
       </button>
-)}
+      {email && (
+        <a class="topbar__email" href={`mailto:${email}`} data-header-email>
+          <span>Email me</span>
+        </a>
+      )}
   </div>
 
   <noscript><nav class="topbar__fallback shell" aria-label={text('site.sectionIndex')}>{sectionLinks.map(link => <a href={`#${link.id}`}>{link.label}</a>)}</nav></noscript>
