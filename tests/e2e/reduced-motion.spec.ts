@@ -75,28 +75,4 @@ test.describe('reduced motion', () => {
     }
   })
 
-  test('gallery strip navigation avoids smooth scrolling with reduced motion', async ({ page }) => {
-    await page.goto('./')
-    await waitForScrollReady(page)
-    await goToSection(page, 'gallery')
-    await page.locator('[data-gallery-mode="strip"]').click()
-    const scroller = page.locator('.gallery__scroller')
-    await scroller.evaluate((element) => {
-      const scrollTo = element.scrollTo.bind(element)
-      element.scrollTo = (options?: number | ScrollToOptions, y?: number) => {
-        if (typeof options === 'number') {
-          element.dataset.requestedScrollBehavior = 'auto'
-          scrollTo(options, y ?? 0)
-        }
-        else {
-          element.dataset.requestedScrollBehavior = options?.behavior ?? 'auto'
-          scrollTo(options)
-        }
-      }
-    })
-    await page.locator('[data-strip-next]').click()
-    await expect(scroller).toHaveAttribute('data-requested-scroll-behavior', /^(auto|instant)$/)
-    await expect(page.locator('[data-strip-current]')).toHaveText('02')
-    expect(await scroller.evaluate(element => element.scrollLeft)).toBeGreaterThan(0)
-  })
 })

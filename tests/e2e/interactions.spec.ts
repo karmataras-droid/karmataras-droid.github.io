@@ -73,67 +73,8 @@ test.describe('section interactions', () => {
       category: uiText('skills.allCategories'),
     }))
     await expect(otherGroup).toBeVisible()
-    await goToSection(page, 'gallery')
-    await expect(page.locator('#gallery-title')).toBeInViewport()
-  })
-
-  test('gallery strip buttons and keyboard advance the native horizontal scroller', async ({ page }) => {
-    await page.goto('./')
-    await waitForScrollReady(page)
-    await goToSection(page, 'gallery')
-    await page.locator('[data-gallery-mode="strip"]').click()
-    await expect(page.locator('#gallery-board')).toBeHidden()
-    await expect(page.locator('#gallery-board')).toHaveAttribute('inert', '')
-    await expect(page.locator('#gallery-strip')).toBeVisible()
-    await expect(page.locator('[data-gallery-mode="strip"]')).toHaveAttribute('aria-pressed', 'true')
-
-    const current = page.locator('[data-strip-current]')
-    await expect(current).toHaveText('01')
-
-    await page.locator('[data-strip-next]').click()
-    await expect.poll(async () => current.textContent()).toBe('02')
-    expect(await page.locator('.gallery__scroller').evaluate(element => element.scrollLeft)).toBeGreaterThan(0)
-
-    await page.locator('.gallery__scroller').focus()
-    await page.keyboard.press('ArrowLeft')
-    await expect.poll(async () => current.textContent()).toBe('01')
-  })
-
-  test('switching gallery modes changes the accessible lightbox group', async ({ page }) => {
-    await page.goto('./')
-    await waitForScrollReady(page)
-    await goToSection(page, 'gallery')
-    await page.locator('[data-gallery-mode="board"]').click()
-    await expect(page.locator('#gallery-board')).toBeVisible()
-    await expect(page.locator('#gallery-strip')).toBeHidden()
-    await expect(page.locator('#gallery-strip')).toHaveAttribute('inert', '')
-    await expect(page.locator('#gallery-strip [data-lightbox]')).toHaveCount(0)
-    await expect(page.locator('#gallery-board [data-lightbox="gallery"]')).toHaveCount(Math.min(4, cv.images?.list.length ?? 0))
-
-    await page.locator('[data-gallery-mode="strip"]').click()
-    await expect(page.locator('#gallery-board [data-lightbox]')).toHaveCount(0)
-    await expect(page.locator('#gallery-strip [data-lightbox="gallery"]')).toHaveCount(cv.images?.list.length ?? 0)
-  })
-
-  test('dragging a board print does not open the lightbox and reset restores it', async ({ page, isMobile }) => {
-    test.skip(isMobile, 'The board drag uses a fine pointer')
-    await page.goto('./')
-    await waitForScrollReady(page)
-    await goToSection(page, 'gallery')
-    const print = page.locator('[data-board-print]').first()
-    await print.scrollIntoViewIfNeeded()
-    const box = await print.boundingBox()
-    expect(box).not.toBeNull()
-    await page.mouse.move(box!.x + box!.width / 2, box!.y + box!.height / 2)
-    await page.mouse.down()
-    await page.mouse.move(box!.x + box!.width / 2 + 60, box!.y + box!.height / 2 + 30, { steps: 8 })
-    await page.mouse.up()
-
-    await expect(page.locator('#lightbox')).toBeHidden()
-    expect(await print.evaluate(element => element.style.getPropertyValue('--dx'))).not.toBe('')
-    await page.locator('[data-board-reset]').click()
-    await expect(page.locator('[data-board-status]')).toHaveText(uiText('gallery.resetStatus'))
-    expect(await print.evaluate(element => element.style.getPropertyValue('--dx'))).toBe('')
+    await goToSection(page, 'contact')
+    await expect(page.locator('#contact-title')).toBeInViewport()
   })
 
   test('denied clipboard access selects the actual email for manual copying', async ({ page }) => {
