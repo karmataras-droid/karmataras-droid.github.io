@@ -2235,20 +2235,6 @@
             "Open the section index"
           ]
         },
-        "site.print": {
-          "type": "string",
-          "description": "Interface copy: site.print. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Print / PDF"
-          ]
-        },
-        "site.profiles": {
-          "type": "string",
-          "description": "Interface copy: site.profiles. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Profiles"
-          ]
-        },
         "site.sectionIndex": {
           "type": "string",
           "description": "Interface copy: site.sectionIndex. Keep any {placeholder} tokens intact.",
