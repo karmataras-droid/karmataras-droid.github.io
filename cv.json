@@ -43,7 +43,7 @@
     },
     "loader": {
       "enabled": true,
-      "minimumDuration": 800,
+      "minimumDuration": 1400,
       "maxWait": 6000,
       "label": "Taras Semeniuk",
       "labels": [
