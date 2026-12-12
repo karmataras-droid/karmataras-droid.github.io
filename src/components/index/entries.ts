@@ -24,7 +24,7 @@ const indexEntries: IndexEntry[] = [
     meta: `${text('common.case')} ${String(projectIndex + 1).padStart(2, '0')}`,
     href: `#project-${projectIndex + 1}`,
     search: `${project.name} ${project.description} case file project ${project.isActive === false
-      ? 'archived'
+      ? ''
       : 'active'}`,
   })),
   ...(section('skills').enabled

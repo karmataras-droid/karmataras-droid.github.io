@@ -43,7 +43,7 @@
     },
     "loader": {
       "enabled": true,
-      "minimumDuration": 1400,
+      "minimumDuration": 2000,
       "maxWait": 6000,
       "label": "Taras Semeniuk",
       "labels": [
@@ -521,16 +521,7 @@
       ]
     }
   ],
-  "languages": [
-    {
-      "language": "English",
-      "fluency": "Fluent"
-    },
-    {
-      "language": "Ukrainian",
-      "fluency": "Native"
-    }
-  ],
+  "languages": [],
   "interests": [],
   "references": [],
   "images": {
@@ -581,8 +572,7 @@
     "common.email": "Email",
     "common.phone": "Phone",
     "common.website": "Website",
-    "common.live": "Live",
-    "common.archived": "Archived",
+    "common.live": "Working on now",
     "common.archive": "Archive",
     "common.case": "Case",
     "common.caseFile": "Case file",
@@ -616,7 +606,6 @@
     "about.method": "Working method",
     "about.record": "Record",
     "about.signals": "Selected signals",
-    "about.languages": "Languages",
     "about.interests": "Interests",
     "about.references": "References",
     "about.publications": "Publications",

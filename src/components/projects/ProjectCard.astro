@@ -36,7 +36,7 @@ const titleSize = Math.min(7.5, 85 / Math.max(project.name.length, 8))
     <span class="project__case mono">{text('common.case')} {number} / {String(total).padStart(2, '0')}</span>
     <span class="project__index" aria-hidden="true">{number}</span>
     <h3 id={`project-title-${index + 1}`} class="project__title" data-project-title>{project.name}</h3>
-    <StatusStamp live={isLive} archiveClass="project__stamp-archive" />
+    <StatusStamp live={isLive} />
   </header>
 
   <div class="project__spread">
