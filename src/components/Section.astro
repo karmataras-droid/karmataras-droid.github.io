@@ -1,5 +1,5 @@
 ---
-import { section, text } from '@/data/site'
+import { section } from '@/data/site'
 
 interface Props {
   id: string
@@ -31,7 +31,6 @@ const toneClass = {
   data-section-index={index}
   data-section-label={label}
 >
-  <span class="plate__watermark" aria-hidden="true" data-section-watermark>{index}</span>
   <header class="plate-head shell">
     <span class="plate-head__index" aria-hidden="true">{index}</span>
     <div class="plate-head__main">
@@ -67,10 +66,5 @@ const toneClass = {
   </header>
   <div class="plate-body shell">
     <slot />
-  </div>
-  <div class="plate__end shell" aria-hidden="true">
-    <span>{index} / {label}</span>
-    <span class="plate__end-rule"><span data-section-line></span></span>
-    <span>{text('section.continue')}</span>
   </div>
 </section>

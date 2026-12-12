@@ -17,7 +17,7 @@ test.describe('responsive layout', () => {
         await page.setViewportSize(viewport)
         await page.goto('./')
         await waitForScrollReady(page)
-        await expect(page.locator('.hero__foot')).toHaveCSS('opacity', '1')
+        await expect(page.locator('.hero__bottom')).toHaveCSS('opacity', '1')
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1)
         const lines = await page.locator('#hero-title').evaluateAll(elements => elements.map(element => ({
           left: element.getBoundingClientRect().left,
@@ -28,7 +28,7 @@ test.describe('responsive layout', () => {
           expect(line.right).toBeLessThanOrEqual(viewport.width + 1)
         }
         const pin = page.locator('.hero__pin')
-        const bottom = await page.locator('.hero__foot').evaluate(element => element.getBoundingClientRect().bottom)
+        const bottom = await page.locator('.hero__bottom').evaluate(element => element.getBoundingClientRect().bottom)
         const pinBottom = await pin.evaluate(element => element.getBoundingClientRect().bottom)
         expect(bottom).toBeLessThanOrEqual(pinBottom + 1)
         if (await pin.evaluate(element => getComputedStyle(element).position === 'sticky'))

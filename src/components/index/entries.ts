@@ -21,7 +21,7 @@ const indexEntries: IndexEntry[] = [
     : []).map((project, projectIndex) => ({
     group: 'cases' as const,
     label: project.name,
-    meta: `${text('common.case')} ${String(projectIndex + 1).padStart(2, '0')}`,
+    meta: text('common.case'),
     href: `#project-${projectIndex + 1}`,
     search: `${project.name} ${project.description} case file project ${project.isActive === false
       ? ''

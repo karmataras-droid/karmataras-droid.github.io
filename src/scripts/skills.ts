@@ -28,13 +28,9 @@ export function initSkillFilters(): void {
     return
 
   const apply = (filter: string) => {
-    let visible = 0
-
     for (const item of items) {
       const match = filter === 'all' || item.dataset.category === filter
       item.hidden = !match
-      if (match)
-        visible += 1
     }
 
     for (const group of groups) {
@@ -54,7 +50,6 @@ export function initSkillFilters(): void {
         ? uiText('skills.allCategories')
         : uiText('skills.categoryStatus').replace('{category}', filter)
       status.textContent = uiText('skills.status')
-        .replace('{count}', String(visible).padStart(2, '0'))
         .replace('{category}', label)
     }
 

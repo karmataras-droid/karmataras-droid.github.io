@@ -92,7 +92,6 @@ test.describe('section-driven experience', () => {
     await expect(nextLink).toBeFocused()
     await expect(nextLink).toBeInViewport()
     await expect(page.locator('[data-project-exhibition]')).toHaveAttribute('data-active-project', 'project-2')
-    await expect(page.locator('[data-project-current]')).toHaveText('02')
   })
 
   test('case files browse with arrow keys and return focus to the document', async ({ page }) => {

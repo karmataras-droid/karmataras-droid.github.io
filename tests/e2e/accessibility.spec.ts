@@ -64,7 +64,7 @@ test.describe('accessibility', () => {
     await page.goto('./')
     await waitForScrollReady(page)
     await expect(page.locator('.hero__annotation')).toHaveCSS('opacity', '1')
-    await expect(page.locator('.hero__foot')).toHaveCSS('opacity', '1')
+    await expect(page.locator('.hero__bottom')).toHaveCSS('opacity', '1')
     await assertNoSevereViolations(page)
 
     for (const id of SECTION_IDS.slice(1)) {

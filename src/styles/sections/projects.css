@@ -2,7 +2,7 @@
 
   .project-index {
     display: grid;
-    grid-template-columns: minmax(9rem, 0.6fr) minmax(0, 2.4fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem 3rem;
     align-items: start;
     padding-block: 1.4rem;
@@ -30,7 +30,7 @@
   .project-index__list a {
     position: relative;
     display: grid;
-    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.6rem;
     align-items: baseline;
     min-height: 2.75rem;

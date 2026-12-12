@@ -14,8 +14,6 @@ interface Props {
 }
 
 const { project, index, projects } = Astro.props
-const total = String(projects.length).padStart(2, '0')
-const number = String(index + 1).padStart(2, '0')
 const isLive = project.isActive !== false
 const previous = projects[(index - 1 + projects.length) % projects.length]
 const following = projects[(index + 1) % projects.length]
@@ -32,9 +30,6 @@ const repo = project.github
   hidden
 >
   <header class="case-file__head">
-    <span class="mono case-file__number">
-      {text('common.case')} {number} <span aria-hidden="true">/</span> {total}
-    </span>
     <StatusStamp live={isLive} />
   </header>
 
@@ -90,7 +85,6 @@ const repo = project.github
             </div>
           )}
       <figcaption class="mono case-file__caption">
-        <span>{text('case.figure')} {number}</span>
         <span>{project.name}</span>
       </figcaption>
     </figure>
@@ -107,7 +101,6 @@ const repo = project.github
       <Icon name="mdi:arrow-left" width={16} height={16} aria-hidden="true" />
       <span>{text('case.previous')}</span>
     </button>
-    <span class="mono case-file__position" aria-hidden="true">{number} / {total}</span>
     <button
       class="case-file__nav"
       type="button"

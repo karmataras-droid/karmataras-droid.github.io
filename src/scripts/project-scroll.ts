@@ -19,7 +19,6 @@ export function initProjectScroll(main: HTMLElement, headerHeight: () => number)
   if (!exhibition || !pin || !track || panels.length < 2)
     return
 
-  const counter = exhibition.querySelector<HTMLElement>('[data-project-current]')
   const links = [
     ...(exhibition.closest('section')?.querySelectorAll<HTMLAnchorElement>('a[href^="#project-"]') ?? []),
   ]
@@ -47,8 +46,6 @@ export function initProjectScroll(main: HTMLElement, headerHeight: () => number)
     activeIndex = next
     const current = panels[next]!
     exhibition.dataset.activeProject = current.id
-    if (counter)
-      counter.textContent = String(next + 1).padStart(2, '0')
     for (const link of links) {
       if (link.hash === `#${current.id}`)
         link.setAttribute('aria-current', 'true')
@@ -63,8 +60,6 @@ export function initProjectScroll(main: HTMLElement, headerHeight: () => number)
     exhibition.style.removeProperty('--project-progress')
     for (const link of links)
       link.removeAttribute('aria-current')
-    if (counter)
-      counter.textContent = '01'
   }
 
   // The opt-in attribute establishes the flex geometry before it is measured.

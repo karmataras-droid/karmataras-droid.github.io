@@ -20,13 +20,8 @@ award.summary,
 const quote = about?.quote
 const references = cv.references ?? []
 
-const meta = [
-  `${String(personalInfo.length).padStart(2, '0')} ${text('about.facts')}`,
-  `${String(traits.length).padStart(2, '0')} ${text('about.traits')}`,
-  `${String(highlights.length).padStart(2, '0')} ${text('common.highlights')}`,
-].join(' · ')
 ---
-<Section id="about" meta={meta}>
+<Section id="about">
   <div class="about__top">
     <div class="about__intro" data-scroll>
       <p class="kicker">{text('about.intro')}</p>
@@ -46,7 +41,6 @@ const meta = [
         personalInfo.map((item, i) => (
           <div class="about__fact" data-scroll style={`--i: ${i}`}>
             <dt>
-              <span class="about__fact-index mono" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <span class="about__fact-label mono">{item.label}</span>
             </dt>
             <dd class="about__fact-value display">{item.value}</dd>
@@ -64,9 +58,8 @@ const meta = [
         <figcaption class="about__quote-foot">
           <span class="stamp stamp--solid">{text('about.principle')}</span>
           <ul class="about__values" aria-label={text('about.values')}>
-            {quote.values.map((value, i) => (
+            {quote.values.map(value => (
               <li>
-                <span class="mono" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
                 <span>{value.label}</span>
               </li>
             ))}
@@ -81,13 +74,11 @@ const meta = [
     <section class="about__traits" aria-labelledby="about-traits-title" data-scroll>
       <header class="about__block-head">
         <h3 id="about-traits-title" class="about__block-title display">{text('about.traits')}</h3>
-        <span class="mono">{String(traits.length).padStart(2, '0')} / {text('about.method')}</span>
       </header>
       <ol class="about__trait-list">
         {
           traits.map((trait, i) => (
             <li class:list={['about__trait', i % 2 === 1 && 'about__trait--offset']}>
-              <span class="about__trait-index display" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <span class="about__trait-text">{trait.text}</span>
             </li>
           ))
@@ -98,15 +89,12 @@ const meta = [
     <section class="about__record" aria-labelledby="about-record-title" data-scroll>
       <header class="about__block-head">
         <h3 id="about-record-title" class="about__block-title display">{text('about.record')}</h3>
-        <span class="mono">{text('about.signals')}</span>
       </header>
       <ol class="about__record-list">
         {
-          highlights.map((highlight, i) => (
+          highlights.map(highlight => (
             <li>
-              <span class="about__record-index mono" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <span class="about__record-text">{highlight.text}</span>
-              <span class="about__record-arrow" aria-hidden="true">↗</span>
             </li>
           ))
         }

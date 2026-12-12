@@ -506,13 +506,6 @@
         "type": "string"
       },
       "properties": {
-        "about.facts": {
-          "type": "string",
-          "description": "Interface copy: about.facts. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Facts"
-          ]
-        },
         "about.interests": {
           "type": "string",
           "description": "Interface copy: about.interests. Keep any {placeholder} tokens intact.",
@@ -807,13 +800,6 @@
             "Close case file"
           ]
         },
-        "case.figure": {
-          "type": "string",
-          "description": "Interface copy: case.figure. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Fig."
-          ]
-        },
         "case.hint": {
           "type": "string",
           "description": "Interface copy: case.hint. Keep any {placeholder} tokens intact.",
@@ -1094,13 +1080,6 @@
             "Website"
           ]
         },
-        "contact.channels": {
-          "type": "string",
-          "description": "Interface copy: contact.channels. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "channels"
-          ]
-        },
         "contact.copied": {
           "type": "string",
           "description": "Interface copy: contact.copied. Keep any {placeholder} tokens intact.",
@@ -1136,25 +1115,11 @@
             "Contact details"
           ]
         },
-        "contact.direct": {
-          "type": "string",
-          "description": "Interface copy: contact.direct. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Direct"
-          ]
-        },
         "contact.elsewhere": {
           "type": "string",
           "description": "Interface copy: contact.elsewhere. Keep any {placeholder} tokens intact.",
           "examples": [
             "Elsewhere / Profiles"
-          ]
-        },
-        "contact.end": {
-          "type": "string",
-          "description": "Interface copy: contact.end. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "End of dossier"
           ]
         },
         "contact.intro": {
@@ -1176,13 +1141,6 @@
           "description": "Interface copy: contact.poster. Keep any {placeholder} tokens intact.",
           "examples": [
             "Make your own poster"
-          ]
-        },
-        "contact.profiles": {
-          "type": "string",
-          "description": "Interface copy: contact.profiles. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Profiles"
           ]
         },
         "contact.seal": {
@@ -1414,13 +1372,6 @@
           "description": "Interface copy: experience.responsibilities. Keep any {placeholder} tokens intact.",
           "examples": [
             "Responsibilities"
-          ]
-        },
-        "experience.roles": {
-          "type": "string",
-          "description": "Interface copy: experience.roles. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Roles"
           ]
         },
         "experience.stackLabel": {
@@ -2137,27 +2088,6 @@
             "Design with intent. Build for people."
           ]
         },
-        "projects.cases": {
-          "type": "string",
-          "description": "Interface copy: projects.cases. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Cases"
-          ]
-        },
-        "projects.explore": {
-          "type": "string",
-          "description": "Interface copy: projects.explore. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Scroll to explore"
-          ]
-        },
-        "projects.index": {
-          "type": "string",
-          "description": "Interface copy: projects.index. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Index of works"
-          ]
-        },
         "projects.navigation": {
           "type": "string",
           "description": "Interface copy: projects.navigation. Keep any {placeholder} tokens intact.",
@@ -2165,32 +2095,11 @@
             "Choose a project"
           ]
         },
-        "projects.select": {
-          "type": "string",
-          "description": "Interface copy: projects.select. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Select a case"
-          ]
-        },
         "projects.selected": {
           "type": "string",
           "description": "Interface copy: projects.selected. Keep any {placeholder} tokens intact.",
           "examples": [
             "Selected work"
-          ]
-        },
-        "section.continue": {
-          "type": "string",
-          "description": "Interface copy: section.continue. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Continue the story"
-          ]
-        },
-        "site.attribution": {
-          "type": "string",
-          "description": "Interface copy: site.attribution. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Code is MIT. Demo content is fictional."
           ]
         },
         "site.backToTop": {
@@ -2277,25 +2186,11 @@
             "Beginner"
           ]
         },
-        "skills.categories": {
-          "type": "string",
-          "description": "Interface copy: skills.categories. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "categories"
-          ]
-        },
         "skills.categoryStatus": {
           "type": "string",
           "description": "Interface copy: skills.categoryStatus. Keep any {placeholder} tokens intact.",
           "examples": [
             "{category} skills"
-          ]
-        },
-        "skills.entries": {
-          "type": "string",
-          "description": "Interface copy: skills.entries. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "entries"
           ]
         },
         "skills.expert": {
@@ -2319,13 +2214,6 @@
             "The board is the raw material. The case files are the evidence."
           ]
         },
-        "skills.groups": {
-          "type": "string",
-          "description": "Interface copy: skills.groups. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Groups"
-          ]
-        },
         "skills.intermediate": {
           "type": "string",
           "description": "Interface copy: skills.intermediate. Keep any {placeholder} tokens intact.",
@@ -2338,13 +2226,6 @@
           "description": "Interface copy: skills.intro. Keep any {placeholder} tokens intact.",
           "examples": [
             "Working materials"
-          ]
-        },
-        "skills.inventory": {
-          "type": "string",
-          "description": "Interface copy: skills.inventory. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Machine-readable inventory"
           ]
         },
         "skills.note": {
@@ -2380,62 +2261,6 @@
           "description": "Interface copy: skills.status. Keep any {placeholder} tokens intact.",
           "examples": [
             "{count} {category} shown"
-          ]
-        },
-        "story.about": {
-          "type": "string",
-          "description": "Interface copy: story.about. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "A point of view becomes a way of working."
-          ]
-        },
-        "story.contact": {
-          "type": "string",
-          "description": "Interface copy: story.contact. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "A good conversation changes the shape of things."
-          ]
-        },
-        "story.education": {
-          "type": "string",
-          "description": "Interface copy: story.education. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Every finished form starts another question."
-          ]
-        },
-        "story.experience": {
-          "type": "string",
-          "description": "Interface copy: story.experience. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Ideas become practice."
-          ]
-        },
-        "story.gallery": {
-          "type": "string",
-          "description": "Interface copy: story.gallery. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "A different way of looking."
-          ]
-        },
-        "story.projects": {
-          "type": "string",
-          "description": "Interface copy: story.projects. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Practice takes its final form."
-          ]
-        },
-        "story.skills": {
-          "type": "string",
-          "description": "Interface copy: story.skills. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "The materials behind the work."
-          ]
-        },
-        "story.top": {
-          "type": "string",
-          "description": "Interface copy: story.top. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Everything starts with a point of view."
           ]
         },
         "theme.blue": {

@@ -57,7 +57,6 @@ test.describe('section interactions', () => {
     await expect(page.locator('[data-skill-filter="all"]')).toHaveAttribute('aria-pressed', 'false')
     const count = cv.skills.filter(skill => (skill.category ?? 'Core') === category).length
     await expect(page.locator('[data-skill-status]')).toHaveText(uiText('skills.status', {
-      count: String(count).padStart(2, '0'),
       category: uiText('skills.categoryStatus', { category }),
     }))
 
@@ -69,7 +68,6 @@ test.describe('section interactions', () => {
 
     await page.locator('[data-skill-filter="all"]').click()
     await expect(page.locator('[data-skill-status]')).toHaveText(uiText('skills.status', {
-      count: String(cv.skills.length).padStart(2, '0'),
       category: uiText('skills.allCategories'),
     }))
     await expect(otherGroup).toBeVisible()

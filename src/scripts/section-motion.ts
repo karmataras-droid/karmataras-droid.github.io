@@ -41,21 +41,6 @@ export function initReveals(main: HTMLElement): void {
     })
   }
 
-  for (const section of main.querySelectorAll<HTMLElement>('[data-scroll-section]')) {
-    const watermark = section.querySelector('[data-section-watermark]')
-    if (watermark) {
-      gsap.fromTo(watermark, { y: 70 }, {
-        y: -100,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: section,
-          start: 'top bottom',
-          end: 'bottom top',
-          scrub: 1,
-        },
-      })
-    }
-  }
 }
 
 export function initHeroTimeline(_desktop: boolean, _headerHeight: () => number): void {
@@ -63,7 +48,7 @@ export function initHeroTimeline(_desktop: boolean, _headerHeight: () => number)
   if (!hero)
     return
   if (window.scrollY < 20 && !window.location.hash) {
-    gsap.fromTo(hero.querySelectorAll('[data-hero-note], .hero__bottom, .hero__foot'), { opacity: 0, y: 15 }, {
+    gsap.fromTo(hero.querySelectorAll('[data-hero-note], .hero__bottom'), { opacity: 0, y: 15 }, {
       opacity: 1,
       y: 0,
       duration: 0.8,
@@ -311,16 +296,4 @@ export function initSectionTimelines(main: HTMLElement): void {
   initProjectTimelines(main)
   initMaterialTimelines(main)
   initContactTimeline(main)
-  for (const transition of main.querySelectorAll('[data-chapter-transition]')) {
-    gsap.fromTo(transition, { '--bridge-progress': 0 }, {
-      '--bridge-progress': 1,
-      'ease': 'none',
-      'scrollTrigger': {
-        trigger: transition,
-        start: 'top 92%',
-        end: 'bottom 30%',
-        scrub: 0.75,
-      },
-    })
-  }
 }

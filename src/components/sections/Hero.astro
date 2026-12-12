@@ -6,7 +6,6 @@ import { allSections, asset, section } from '@/data/site'
 const { label, email } = cv.basics
 const hero = cv.hero
 const settings = section('top')
-const next = allSections[allSections.findIndex(item => item.id === 'top') + 1]
 const projectTarget = /^#project-(\d+)$/.exec(hero.cta.href)
 const canFollow = !hero.cta.href.startsWith('#') || hero.cta.href === '#main'
   || allSections.some(item => `#${item.id}` === hero.cta.href)
@@ -30,10 +29,6 @@ const canFollow = !hero.cta.href.startsWith('#') || hero.cta.href === '#main'
     </div>
     <div class="hero__bottom shell">
       {hero.metrics.length > 0 && <dl class="hero__metrics">{hero.metrics.map(metric => <div class="hero__metric"><dd class="hero__metric-value display">{metric.value}</dd><dt class="hero__metric-label">{metric.label}</dt></div>)}</dl>}
-    </div>
-    <div class="hero__foot shell">
-      {next && <a class="hero__scroll mono" href={`#${next.id}`}><span class="hero__scroll-line" aria-hidden="true"></span>{hero.scrollLabel}<Arrow direction="down" size={15} /></a>}
-      <span class="hero__issue">{hero.note}</span>
     </div>
   </div>
 </section>

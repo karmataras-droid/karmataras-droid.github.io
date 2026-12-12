@@ -5,19 +5,15 @@ import Icon from '@/components/ui/Icon.astro'
 import { cv } from '@/data/cv'
 import { section, site, text } from '@/data/site'
 
-const { email, phone, profiles, location, name } = cv.basics
+const { email, phone, profiles, location } = cv.basics
 const locationText = [
 ...new Set([
 location?.city,
 location?.region,
 ].filter(Boolean)),
 ].join(', ')
-const meta = profiles.length > 0
-  ? `${String(profiles.length).padStart(2, '0')} ${text('contact.profiles')} · ${text('contact.direct')}`
-  : text('contact.direct')
-const year = new Date().getFullYear()
 ---
-<Section id="contact" meta={meta}>
+<Section id="contact">
   <div class="contact">
     <div class="contact__main">
       <div class="contact__statement-wrap" data-scroll>
@@ -66,7 +62,7 @@ const year = new Date().getFullYear()
         <svg viewBox="0 0 200 200" fill="none">
           <defs><path id="contact-seal-path" d="M100 100m-77 0a77 77 0 1 1 154 0a77 77 0 1 1-154 0" /></defs>
           <circle cx="100" cy="100" r="96" stroke="currentColor" />
-          <text><textPath href="#contact-seal-path">{text('contact.seal').toUpperCase()} / {name.toUpperCase()} / </textPath></text>
+          <text><textPath href="#contact-seal-path">{text('contact.seal').toUpperCase()} / </textPath></text>
           <path d="M62 139 137 64M62 64h75v75" stroke="currentColor" stroke-width="4" />
         </svg>
       </div>
@@ -91,7 +87,6 @@ const year = new Date().getFullYear()
         </p>
       </div>
 
-      <span class="contact__year display" aria-hidden="true">{year}</span>
     </aside>
   </div>
 
@@ -100,13 +95,11 @@ const year = new Date().getFullYear()
       <div class="contact__profiles" data-scroll>
         <div class="contact__profiles-head">
           <h3 class="mono">{text('contact.elsewhere')}</h3>
-          <span class="mono">{String(profiles.length).padStart(2, '0')} {text('contact.channels')}</span>
         </div>
         <ul class="contact__profile-list">
-          {profiles.map((profile, index) => (
+          {profiles.map(profile => (
             <li>
               <a href={profile.url} target="_blank" rel="noopener noreferrer" data-cursor={text('cursor.open')}>
-                <span class="contact__profile-index mono" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                 <span class="contact__profile-icon" aria-hidden="true">
                   <Icon name={profile.icon} width={20} height={20} />
                 </span>
@@ -122,7 +115,6 @@ const year = new Date().getFullYear()
   }
 
   <footer class="contact__foot">
-    <span class="mono">{text('contact.end')} / {name} — {year}</span>
     <a
       class="arrow-link"
       href={section('top').enabled
