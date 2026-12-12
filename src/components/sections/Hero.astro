@@ -18,7 +18,7 @@ const canFollow = !hero.cta.href.startsWith('#') || hero.cta.href === '#main'
         <p class="hero__role">{hero.role || label}</p>
         <h1 id="hero-title" class="hero__description">{hero.description}</h1>
         <p class="hero__coordinates">
-          <span class="hero__location">{hero.location}</span>
+          {hero.location && <span class="hero__location">{hero.location}</span>}
           <span class="hero__local"><span class="hero__availability" aria-hidden="true"></span>{hero.availability}</span>
         </p>
         <div class="hero__actions">
