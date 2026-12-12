@@ -56,8 +56,6 @@
 }
 
 .contact__panel .meta,
-.contact__clock-line .meta,
-.contact__clock,
 .contact__status-note {
   color: var(--fg);
 }
@@ -67,9 +65,6 @@
   line-height: 1;
 }
 
-.contact__clock-line {
-  border-top: 0;
-}
 
 .contact__year {
   display: none;

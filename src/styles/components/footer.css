@@ -139,6 +139,68 @@
         fill: currentColor;
       }
 
+      .footer__palette {
+        margin-top: 1.25rem;
+      }
+
+      .footer__palette .meta {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: var(--ink-fg-3);
+      }
+
+      .footer__palette-control {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+      }
+
+      .footer__swatch {
+        width: 0.65rem;
+        height: 0.65rem;
+        flex: none;
+        background: var(--accent);
+        box-shadow: 0 0 0 3px var(--accent-soft);
+      }
+
+      .footer__select {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+      }
+
+      .footer__select select {
+        appearance: none;
+        -webkit-appearance: none;
+        min-width: 8rem;
+        min-height: 2.75rem;
+        padding: 0 2rem 0 0.75rem;
+        border: 1px solid color-mix(in oklab, var(--ink-fg) 35%, transparent);
+        background: var(--ink-panel);
+        color: var(--ink-fg);
+        font-family: var(--font-mono);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .footer__select::after {
+        content: "▾";
+        position: absolute;
+        right: 0.65rem;
+        top: 50%;
+        transform: translateY(-50%);
+        pointer-events: none;
+        font-size: 0.7rem;
+      }
+
+      .footer__select select:focus-visible {
+        outline: 2px solid var(--accent-lit);
+        outline-offset: 2px;
+      }
+
       .footer__legal {
         display: flex;
         flex-wrap: wrap;
@@ -199,6 +261,7 @@
 
       @media print {
         .footer__watermark,
+        .footer__palette,
         .footer__top {
           display: none;
         }

@@ -29,10 +29,6 @@ const locationText = [location?.city, location?.region].filter(Boolean).join(', 
         <p class="index-dialog__note">
           {text('index.note')}
         </p>
-        <p class="mono index-dialog__clock">
-          {text('common.localTime')}
-          <time data-clock data-time-zone={site.timeZone}>--:--</time>
-        </p>
       </div>
 
       <div class="index-dialog__main">
@@ -116,11 +112,9 @@ const locationText = [location?.city, location?.region].filter(Boolean).join(', 
 </dialog>
 
 <script>
-import { initClocks } from '@/scripts/clock'
 import { initIndexDialog } from '@/scripts/index-dialog'
 
 initIndexDialog()
-initClocks()
 </script>
 
 <style is:global>

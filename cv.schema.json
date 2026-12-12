@@ -947,13 +947,6 @@
             "Live"
           ]
         },
-        "common.localTime": {
-          "type": "string",
-          "description": "Interface copy: common.localTime. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Local time"
-          ]
-        },
         "common.location": {
           "type": "string",
           "description": "Interface copy: common.location. Keep any {placeholder} tokens intact.",
@@ -2309,7 +2302,7 @@
           "type": "string",
           "description": "Interface copy: theme.paletteLabel. Keep any {placeholder} tokens intact.",
           "examples": [
-            "Color palette"
+            "Theme"
           ]
         },
         "theme.pink": {

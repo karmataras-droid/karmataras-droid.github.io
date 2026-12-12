@@ -97,6 +97,9 @@ test.describe('floating navigation and cursor', () => {
     await page.mouse.click(theme.x, theme.y)
     await expect(page.locator('html')).toHaveClass(/\bdark\b/)
     await expect(page.locator('#themeSwitch')).toHaveAttribute('aria-pressed', 'true')
+    await expect(page.locator('.topbar #themeSelect')).toHaveCount(0)
+    await expect(page.locator('.footer #themeSelect')).toHaveCount(1)
+    await page.locator('#themeSelect').scrollIntoViewIfNeeded()
     await expect.poll(() => page.locator('#themeSelect').evaluate((element) => {
       const rect = element.getBoundingClientRect()
       return element.contains(document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2))

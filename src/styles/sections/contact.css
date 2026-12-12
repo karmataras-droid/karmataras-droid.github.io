@@ -112,19 +112,7 @@
         line-height: 0.95;
       }
 
-      .contact__clock-line {
-        display: flex;
-        align-items: baseline;
-        gap: 0.5rem;
-        margin-top: 0.8rem;
-        padding-top: 0.6rem;
-        border-top: 1px solid color-mix(in oklab, var(--ink-fg) 25%, transparent);
-      }
 
-      .contact__clock {
-        font-size: 1.5rem;
-        color: var(--ink-fg);
-      }
 
       .contact__status {
         display: flex;

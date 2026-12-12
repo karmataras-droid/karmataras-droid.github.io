@@ -27,6 +27,12 @@ test.describe('theme controls', () => {
     await page.goto('./')
     await waitForScrollReady(page)
 
+    await expect(page.locator('.topbar #themeSwitch')).toHaveCount(1)
+    await expect(page.locator('.topbar #themeSelect')).toHaveCount(0)
+    await expect(page.locator('.footer #themeSelect')).toHaveCount(1)
+    await expect(page.locator('label[for="themeSelect"]')).toHaveText(uiText('theme.paletteLabel'))
+    await expect(page.getByText('Local time', { exact: true })).toHaveCount(0)
+
     const html = page.locator('html')
     await expect(html).toHaveAttribute('data-theme', cv.basics.theme)
 

@@ -3,7 +3,7 @@ import Section from '@/components/Section.astro'
 import Arrow from '@/components/ui/Arrow.astro'
 import Icon from '@/components/ui/Icon.astro'
 import { cv } from '@/data/cv'
-import { section, site, text } from '@/data/site'
+import { section, text } from '@/data/site'
 
 const { email, phone, profiles, location } = cv.basics
 const locationText = [
@@ -69,11 +69,6 @@ location?.region,
       <div class="contact__panel" data-scroll="right">
         <span class="meta">{text('common.location')}</span>
         <p class="contact__place display">{locationText}</p>
-        <div class="contact__clock-line">
-          <span class="meta">{text('common.localTime')}</span>
-          <time class="contact__clock mono" data-clock data-time-zone={site.timeZone}>--:--</time>
-          <span class="meta" data-clock-zone>{site.timeZone}</span>
-        </div>
       </div>
 
       <div class="contact__panel" data-scroll="right">

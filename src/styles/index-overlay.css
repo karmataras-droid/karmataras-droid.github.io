@@ -164,7 +164,8 @@
   text-transform: none;
 }
 
-.index-dialog .index-dialog__note, .index-dialog .index-dialog__clock, .index-dialog .index-dialog__clock time {
+
+.index-dialog .index-dialog__note {
   color: inherit;
 }
 
@@ -174,16 +175,7 @@
   line-height: 1.55;
 }
 
-.index-dialog .index-dialog__clock {
-  flex-direction: column;
-  gap: .4rem;
-  margin-top: 2rem;
-  font-size: .58rem;
-}
 
-.index-dialog .index-dialog__clock time {
-  font-size: 1.3rem;
-}
 
 .index-dialog .index-dialog__list {
   border: 0;

@@ -101,19 +101,7 @@
     line-height: 1.5;
   }
 
-  .index-dialog__clock {
-    margin-top: auto;
-    display: flex;
-    align-items: baseline;
-    gap: 0.75rem;
-    color: var(--ink-fg-2);
-  }
 
-  .index-dialog__clock time {
-    color: var(--accent-lit);
-    font-size: 1.5rem;
-    letter-spacing: 0.02em;
-  }
 
   .index-dialog__find {
     position: sticky;
@@ -499,9 +487,6 @@
       font-size: clamp(3.5rem, 18vw, 5rem);
     }
 
-    .index-dialog__clock {
-      margin-top: 0;
-    }
 
     .index-dialog__link {
       grid-template-columns: 2.25rem minmax(0, 1fr) 1rem;
