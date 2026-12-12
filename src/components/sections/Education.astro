@@ -6,8 +6,8 @@ import { formatDateRange, getYear } from '@/utils/date'
 
 const { education, certificates } = cv
 const meta = [
-  `${String(education.length).padStart(2, '0')} ${text('education.schools')}`,
-  `${String(certificates.length).padStart(2, '0')} ${text('education.certificates')}`,
+  text('education.schools'),
+  text('education.certificates'),
 ].join(' · ')
 const firstYear = [...education]
   .map(item => getYear(item.startDate))
@@ -30,14 +30,13 @@ const lastYear = education.some(item => !item.endDate)
 
       <ol class="education__list">
         {
-          education.map((item, index) => {
+          education.map((item) => {
             const isCurrent = !item.endDate
             return (
               <li class="school" data-scroll>
                 <div class="school__year display" aria-hidden="true">{getYear(item.startDate) ?? '—'}</div>
                 <div class="school__body">
                   <div class="school__top">
-                    <span class="mono school__index">{String(index + 1).padStart(2, '0')}</span>
                     {isCurrent
                       ? (
                           <span class="stamp stamp--solid">
@@ -78,7 +77,7 @@ const lastYear = education.some(item => !item.endDate)
           <div class="certs" data-scroll="right">
             <header class="certs__head">
               <span class="kicker">{text('education.certified')}</span>
-              <span class="mono">{String(certificates.length).padStart(2, '0')} {text('education.records')}</span>
+              <span class="mono">{text('education.records')}</span>
             </header>
 
             {certificates.map((certificate, index) => (
@@ -100,7 +99,7 @@ const lastYear = education.some(item => !item.endDate)
                 </div>
 
                 <div class="cert__body">
-                  <span class="mono cert__label">{text('education.certificate')} {String(index + 1).padStart(2, '0')}</span>
+                  <span class="mono cert__label">{text('education.certificate')}</span>
                   <h4 id={`education-cert-title-${index}`} class="cert__name display">{certificate.name}</h4>
                   <dl class="cert__facts">
                     <div>

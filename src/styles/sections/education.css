@@ -56,13 +56,9 @@
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-end;
         gap: 0.5rem 1rem;
         margin-bottom: 0.7rem;
-      }
-
-      .school__index {
-        color: var(--accent-text);
       }
 
       .school__done {
