@@ -17,7 +17,8 @@ award.summary,
 ].filter(Boolean).join(' / '),
 })),
 ]
-const quote = about?.quote
+const quote = about?.quote?.text?.trim() ? about.quote : undefined
+const principle = text('about.principle').trim()
 const references = cv.references ?? []
 
 ---
@@ -55,16 +56,20 @@ const references = cv.references ?? []
       <figure class="about__quote" data-scroll="left">
         <span class="about__quote-mark display" aria-hidden="true">“</span>
         <blockquote class="about__quote-text">{quote.text}</blockquote>
-        <figcaption class="about__quote-foot">
-          <span class="stamp stamp--solid">{text('about.principle')}</span>
-          <ul class="about__values" aria-label={text('about.values')}>
-            {quote.values.map(value => (
-              <li>
-                <span>{value.label}</span>
-              </li>
-            ))}
-          </ul>
-        </figcaption>
+        {(principle || quote.values.length > 0) && (
+          <figcaption class="about__quote-foot">
+            {principle && <span class="stamp stamp--solid">{principle}</span>}
+            {quote.values.length > 0 && (
+              <ul class="about__values" aria-label={text('about.values')}>
+                {quote.values.map(value => (
+                  <li>
+                    <span>{value.label}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </figcaption>
+        )}
         <span class="about__quote-grid" aria-hidden="true"></span>
       </figure>
     )

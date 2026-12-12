@@ -130,21 +130,8 @@
         }
       ],
       "quote": {
-        "text": "Make the useful beautiful, and the beautiful useful.",
-        "values": [
-          {
-            "label": "Observe"
-          },
-          {
-            "label": "Question"
-          },
-          {
-            "label": "Make"
-          },
-          {
-            "label": "Refine"
-          }
-        ]
+        "text": "",
+        "values": []
       }
     }
   },
@@ -596,7 +583,7 @@
     "about.manifestoMiddle": "Useful things",
     "about.manifestoLast": "out.",
     "about.note": "B2B marketer based in Leeds.",
-    "about.principle": "Operating principle",
+    "about.principle": "",
     "about.values": "Values",
     "about.method": "Working method",
     "about.record": "Record",
