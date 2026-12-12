@@ -14,7 +14,7 @@ test.describe('page shell', () => {
     const name = cvBasics.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
     await expect(page).toHaveTitle(cv.site.seo.title || new RegExp(name))
     await expect(page.locator('#main')).toBeVisible()
-    await expect(page.locator('#hero-title')).toHaveAccessibleName(cvBasics.name)
+    await expect(page.locator('#hero-title')).toHaveAccessibleName(cv.hero.description)
     await expect(page.locator('html')).not.toHaveClass(/\bscreen-mode\b/)
     await expect(page.locator('.screen-scene, #screenDrawer')).toHaveCount(0)
     await expect(page.locator('astro-error-overlay, vite-error-overlay')).toHaveCount(0)
@@ -33,7 +33,7 @@ test.describe('page shell', () => {
     await expect(page.locator('html')).toHaveAttribute('data-motion', 'reduced')
     const heading = page.locator('#main h1')
     await expect(heading).toBeVisible()
-    await expect(heading).toHaveAccessibleName(cvBasics.name)
+    await expect(heading).toHaveAccessibleName(cv.hero.description)
 
     for (const id of CORE_SECTIONS)
       await expect(page.locator(`#${id}`)).toHaveCount(1)
@@ -52,7 +52,7 @@ test.describe('page shell', () => {
     try {
       await page.goto('./')
       await expect(page.locator('#hero-title')).toBeVisible()
-      await expect(page.locator('#hero-title')).toHaveAccessibleName(cvBasics.name)
+      await expect(page.locator('#hero-title')).toHaveAccessibleName(cv.hero.description)
       if (cv.hero.globe.enabled) {
         await expect(page.locator('.pixel-globe__fallback')).toBeVisible()
         await expect(page.locator('[data-globe-toggle]')).toBeHidden()

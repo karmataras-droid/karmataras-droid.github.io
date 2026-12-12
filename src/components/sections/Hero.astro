@@ -4,7 +4,7 @@ import Icon from '@/components/ui/Icon.astro'
 import { cv } from '@/data/cv'
 import { allSections, asset, section, site, text } from '@/data/site'
 
-const { name, label, email, profiles } = cv.basics
+const { label, email, profiles } = cv.basics
 const hero = cv.hero
 const settings = section('top')
 const next = allSections[allSections.findIndex(item => item.id === 'top') + 1]
@@ -17,9 +17,8 @@ const canFollow = !hero.cta.href.startsWith('#') || hero.cta.href === '#main'
   <div class="hero__pin">
     <div class="hero__layout shell">
       <div class="hero__annotation" data-hero-note>
-        <h1 id="hero-title" class="hero__name" aria-label={name}><span class="hero__line" aria-hidden="true">{name}</span></h1>
         <p class="hero__role">{hero.role || label}</p>
-        <p class="hero__description">{hero.description}</p>
+        <h1 id="hero-title" class="hero__description">{hero.description}</h1>
         <p class="hero__coordinates">
           <span class="hero__location">{hero.location}</span>
           <span class="hero__local"><span class="hero__availability" aria-hidden="true"></span>{hero.availability}</span>

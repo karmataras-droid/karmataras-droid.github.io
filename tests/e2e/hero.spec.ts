@@ -97,7 +97,7 @@ test.describe('configurable hero', () => {
     const initial = await canvas.evaluate(element => (element as HTMLCanvasElement).toDataURL())
     await page.waitForTimeout(250)
     expect(await canvas.evaluate(element => (element as HTMLCanvasElement).toDataURL()) === initial).toBe(true)
-    await expect(page.locator('#hero-title')).toHaveAccessibleName(cv.basics.name)
+    await expect(page.locator('#hero-title')).toHaveAccessibleName(cv.hero.description)
     if (cv.hero.typography.mixed && cv.hero.typography.shuffle) {
       await page.locator('[data-type-remix]').click()
       await expect(page.locator('[data-type-mix]')).toHaveAttribute('data-type-iteration', String(cv.hero.typography.seed + 1))

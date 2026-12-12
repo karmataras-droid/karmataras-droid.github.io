@@ -19,7 +19,7 @@ test.describe('responsive layout', () => {
         await waitForScrollReady(page)
         await expect(page.locator('.hero__foot')).toHaveCSS('opacity', '1')
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1)
-        const lines = await page.locator('.hero__line').evaluateAll(elements => elements.map(element => ({
+        const lines = await page.locator('#hero-title').evaluateAll(elements => elements.map(element => ({
           left: element.getBoundingClientRect().left,
           right: element.getBoundingClientRect().right,
         })))
