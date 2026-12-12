@@ -1276,20 +1276,6 @@
             "Visit"
           ]
         },
-        "education.aside": {
-          "type": "string",
-          "description": "Interface copy: education.aside. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Education supplies the frame; practice supplies the proof."
-          ]
-        },
-        "education.asideTitle": {
-          "type": "string",
-          "description": "Interface copy: education.asideTitle. Keep any {placeholder} tokens intact.",
-          "examples": [
-            "Plate note"
-          ]
-        },
         "education.certificate": {
           "type": "string",
           "description": "Interface copy: education.certificate. Keep any {placeholder} tokens intact.",

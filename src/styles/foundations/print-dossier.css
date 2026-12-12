@@ -450,16 +450,6 @@
     font-size: 6pt !important;
   }
 
-  .education__aside-note {
-    margin-top: 3mm !important;
-    padding-top: 1mm !important;
-    border-top: 0.5pt solid #999 !important;
-  }
-
-  .education__aside-note p {
-    font-size: 7pt !important;
-  }
-
   .skills__intro {
     display: block !important;
     margin-bottom: 3mm !important;

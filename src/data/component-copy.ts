@@ -78,8 +78,6 @@ export const componentCopy: Record<string, string> = {
   'education.issuer': 'Issuer',
   'education.issued': 'Issued',
   'education.verify': 'Verify credential',
-  'education.asideTitle': 'Plate note',
-  'education.aside': 'Education supplies the frame; practice supplies the proof.',
   'projects.cases': 'Cases',
   'projects.index': 'Index of works',
   'projects.select': 'Select a case',
