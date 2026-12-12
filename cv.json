@@ -346,12 +346,12 @@
       }
     },
     {
-      "name": "Ongoing webinar series",
-      "description": "Demand generation and audience growth in a crowded market. I crafted compelling narratives for over 20 lead generation webinars, running each from setup to content repurposing. Achieved registration targets across the series.",
-      "isActive": true,
+      "name": "Lead generation webinar series at VUX AI",
+      "description": "Demand generation and audience growth in a crowded market. I produced and ran over 20 lead generation webinars at VUX, crafting compelling narratives and running each from setup to content repurposing. Achieved registration targets across the series.",
+      "isActive": false,
       "highlights": [
         "Over 20 lead generation webinars",
-        "Run from setup to content repurposing",
+        "Ran each from setup to content repurposing",
         "Achieved registration targets across the series"
       ],
       "image": {
