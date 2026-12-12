@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { goToSection, waitForScrollReady } from './scroll-helpers'
+import { waitForScrollReady } from './scroll-helpers'
 
 test.describe('reduced motion', () => {
   test.use({ reducedMotion: 'reduce' })
@@ -74,5 +74,4 @@ test.describe('reduced motion', () => {
       await expect(page.locator('html')).toHaveClass(/\bcursor-enabled\b/)
     }
   })
-
 })

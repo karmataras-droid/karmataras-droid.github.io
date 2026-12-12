@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test'
 import { expect, test } from '@playwright/test'
-import { goToProject, goToSection, waitForScrollReady } from './scroll-helpers'
+import { goToProject, waitForScrollReady } from './scroll-helpers'
 
 async function assertLightbox(page: Page, group: 'projects'): Promise<void> {
   const trigger = page.locator(`#project-1 [data-lightbox="${group}"]`).first()
@@ -35,5 +35,4 @@ test.describe('image lightbox', () => {
     await goToProject(page, 1)
     await assertLightbox(page, 'projects')
   })
-
 })

@@ -176,12 +176,12 @@
     "note": "Design with intent. Build for people.",
     "scrollLabel": "Scroll to unfold",
     "typography": {
-      "mixed": true,
-      "shuffle": true,
+      "mixed": false,
+      "shuffle": false,
       "seed": 2026
     },
     "globe": {
-      "enabled": true,
+      "enabled": false,
       "autoRotate": true,
       "speed": 0.12,
       "dotSize": 2.2,

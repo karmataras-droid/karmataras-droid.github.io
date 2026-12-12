@@ -10,7 +10,8 @@
   background: var(--bg);
 }
 
-/* Solid background once scrolled, in both light and dark themes. */
+/* Solid background at the top and once scrolled, in both themes. */
+.topbar[data-dock-state="top"],
 .topbar[data-dock-state="scrolled"] {
   background: var(--bg);
 }
@@ -27,7 +28,7 @@
   background: var(--accent);
   color: var(--on-accent);
   font-family: var(--font-mono);
-  font-size: var(--fs-label);
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -42,7 +43,7 @@
   background: var(--bg);
   color: var(--fg);
   border-color: var(--line-strong);
-  box-shadow: 3px 3px 0 color-mix(in srgb, var(--fg) 12%, transparent);
+  box-shadow: none;
 }
 
 .topbar__index-tile.topbar__index--neutral:hover {
@@ -56,6 +57,8 @@
   justify-content: space-between;
   gap: 1rem;
   min-height: 4.5rem;
+  padding-inline: var(--gutter);
+  background: var(--bg);
 }
 
 .topbar__brand {
@@ -74,14 +77,14 @@
 .topbar__brand-mark {
   display: grid;
   place-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
+  width: 1.5rem;
+  height: 1.5rem;
   background: var(--accent);
   color: var(--on-accent);
   font-family: var(--font-display);
   font-size: 1.1rem;
   line-height: 1;
-  transform: rotate(-4deg);
+  transform: none;
 }
 
 .topbar__nav {
@@ -89,7 +92,7 @@
   align-items: stretch;
   gap: 0;
   font-family: var(--font-mono);
-  font-size: var(--fs-label);
+  font-size: 0.8125rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -139,10 +142,10 @@
   padding-inline: 0.65rem;
   border: 0;
   border-right: 1px solid var(--line-soft);
-  background: transparent;
+  background: var(--bg);
   color: var(--fg);
   font-family: var(--font-mono);
-  font-size: var(--fs-label);
+  font-size: 0.8125rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   transition:
@@ -186,10 +189,10 @@
   height: 100%;
   padding: 0 1.1rem 0 0;
   border: 0;
-  background: transparent;
+  background: var(--bg);
   color: var(--fg);
   font-family: var(--font-mono);
-  font-size: var(--fs-label);
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -358,13 +361,19 @@
   }
 }
 
-@media (min-width: 64rem) and (max-width: 90rem) {
+@media (min-width: 48rem) and (max-width: 90rem) {
   .rail {
     right: 0.25rem;
   }
 
   .rail__link {
+    min-width: 2rem;
+    padding-inline: 0.1rem;
     font-size: 0.55rem;
+  }
+
+  .rail__num {
+    min-width: 1.25rem;
   }
 }
 

@@ -117,13 +117,13 @@ test.describe('floating navigation and cursor', () => {
     await assertCursorAboveChrome(page, page.locator('.topbar__nav a[href="#about"]'))
   })
 
-  test('floating navigation remains inset and tracks the real active section', async ({ page, isMobile }) => {
+  test('solid header bar tracks the real active section', async ({ page, isMobile }) => {
     await page.goto('./')
     await waitForScrollReady(page)
     const topbar = page.locator('.topbar')
     await expect(topbar).toHaveAttribute('data-nav-layout', 'split')
-    await expect(topbar).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
-    await expect(topbar).toHaveCSS('pointer-events', 'none')
+    await expect(topbar).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
+    await expect(topbar).toHaveCSS('pointer-events', 'auto')
     for (const tile of await page.locator('.topbar__brand, .topbar__appearance, .topbar__index-tile').all())
       await expect(tile).toHaveCSS('pointer-events', 'auto')
     await expect(topbar).toHaveCSS('position', 'fixed')
@@ -132,9 +132,9 @@ test.describe('floating navigation and cursor', () => {
     await expect(topbar).toHaveAttribute('data-dock-state', 'scrolled')
     const box = await topbar.boundingBox()
     expect(box).not.toBeNull()
-    expect(box!.x).toBeGreaterThan(0)
-    expect(box!.y).toBeGreaterThan(0)
-    expect(box!.x + box!.width).toBeLessThan(page.viewportSize()!.width)
+    expect(box!.x).toBe(0)
+    expect(box!.y).toBe(0)
+    expect(box!.x + box!.width).toBe(page.viewportSize()!.width)
     await expect(page.locator('[data-index-open]')).toBeInViewport()
 
     if (!isMobile) {
