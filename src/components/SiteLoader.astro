@@ -3,11 +3,18 @@ import ConstructionMark from '@/components/ConstructionMark.astro'
 import { site, text } from '@/data/site'
 import '../styles/loader.css'
 
-const { colors, label, minimumDuration, maxWait } = site.loader
-const plates = [
-  ...colors.slice(1),
-  colors[0]!,
-]
+const { colors, label, labels, minimumDuration, maxWait } = site.loader
+const plates = labels.length > 0
+  ? labels.map((plateLabel, index) => ({
+      color: index === labels.length - 1
+        ? colors[0]!
+        : colors[(index + 1) % colors.length]!,
+      label: plateLabel,
+    }))
+  : [
+      ...colors.slice(1),
+      colors[0]!,
+    ].map(color => ({ color, label: '' }))
 const positions = [
   {
     x: 33,
@@ -72,26 +79,25 @@ const onFinal = (lightness + 0.05) / 0.05 >= 1.05 / (lightness + 0.05)
 >
   <div class="site-loader__grid" aria-hidden="true"></div>
   <div class="site-loader__plates" aria-hidden="true">
-    {plates.map((color, index) => {
+    {plates.map((plate, index) => {
       const position = positions[index]!
       return (
         <div
           class="site-loader__plate"
           data-loader-plate
           data-loader-angle={position.angle}
-          style={`--plate-color: ${color}; --plate-x: ${position.x}%; --plate-y: ${position.y}%; --plate-width: ${position.width}vw; --plate-height: ${position.height}svh; --plate-angle: ${position.angle}deg; --plate-order: ${index}`}
-        ><span class="site-loader__plate-number">{String(index + 1).padStart(2, '0')}</span></div>
+          style={`--plate-color: ${plate.color}; --plate-x: ${position.x}%; --plate-y: ${position.y}%; --plate-width: ${position.width}vw; --plate-height: ${position.height}svh; --plate-angle: ${position.angle}deg; --plate-order: ${index}`}
+        >{plate.label && <span class="site-loader__plate-label">{plate.label}</span>}</div>
       )
     })}
   </div>
   <div class="site-loader__masthead">
     <span class="site-loader__brand">{label}</span>
-    <span class="site-loader__register" aria-hidden="true">01 / {String(plates.length).padStart(2, '0')}</span>
   </div>
   <div class="site-loader__wordmark" aria-hidden="true"><span class="site-loader__signature"><ConstructionMark /></span><span>{label}</span></div>
   <div class="site-loader__footer">
     <p class="site-loader__status" role="status" aria-live="polite" data-loader-status>{text('loader.loading')}</p>
-    <span class="site-loader__marks" aria-hidden="true">{plates.map((color, index) => <span style={`--mark-color: ${color}; --mark-index: ${index}`}></span>)}</span>
+    <span class="site-loader__marks" aria-hidden="true">{plates.map((plate, index) => <span style={`--mark-color: ${plate.color}; --mark-index: ${index}`}></span>)}</span>
     <button class="site-loader__skip" type="button" data-loader-skip>{text('loader.enter')}<span aria-hidden="true">↗</span></button>
   </div>
 </div>

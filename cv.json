@@ -46,6 +46,12 @@
       "minimumDuration": 800,
       "maxWait": 6000,
       "label": "Taras Semeniuk",
+      "labels": [
+        "Demand generation",
+        "Content and communications",
+        "CRM and automation",
+        "AI and measurement"
+      ],
       "colors": [
         "#f03a17",
         "#1d4ed8",

@@ -8,6 +8,7 @@ describe('loader configuration', () => {
     expect(loader.minimumDuration).toBe(1800)
     expect(loader.maxWait).toBe(6000)
     expect(loader.colors).toHaveLength(5)
+    expect(loader.labels).toEqual([])
   })
 
   it('supports disabling the loader without requiring timing or color fields', () => {
